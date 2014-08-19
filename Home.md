@@ -38,6 +38,7 @@ From the command line:
 	
 	sudo apt-get install redis-server
 	gem install sidekiq
+	rbenv rehash
 
 ## Setup Application
 
