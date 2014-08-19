@@ -30,9 +30,7 @@ From the command line:
 
 From the command line:
 
-	gem install rdoc --no-ri --no-rdoc
 	gem install bundler --no-ri --no-rdoc
-	gem install rake --no-ri --no-rdoc
 	rbenv rehash
 	gem install rails -v 4.0.9 
 
