@@ -72,7 +72,7 @@ In the console:
 From the command line from the Scumblr root folder:
 
 	redis-server &
-	bundle exec sidekiq -l logs/sidekiq.log
+	bundle exec sidekiq -l log/sidekiq.log
 	bundle exec rails s
 	
 Now connect to your server on port 3000
