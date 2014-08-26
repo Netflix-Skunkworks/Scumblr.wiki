@@ -44,7 +44,7 @@ From the command line:
 
 From the command line:
 
-	git clone git@github.com:Netflix/Scumblr.git
+	git clone git@github.com/Netflix/Scumblr.git
 	cd Scumblr
 	bundle install
 	rake db:create
