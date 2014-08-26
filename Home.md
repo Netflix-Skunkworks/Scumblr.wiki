@@ -83,12 +83,12 @@ This secion will discuss additional items that should be configured before using
 
 ### Scumblr Configuration
 
-Scumblr integrates with other services and APIs in order to find results and generate screenshots. Locations and API keys should be placed in config/initializers/scumblr.rb. In this file you can set:
+Scumblr integrates with other services and APIs in order to find results and generate screenshots. Locations and API keys should be placed in config/initializers/scumblr.rb. A sample of this file is located at config/initializers/scumblr.rb.sample. In this file you can set:
 
 * The URL where Sketchy can be accessed (if using Sketchy to generate screenshots)
 * Keys, Secrets, and IDs for API authentication/authorization (Google, Apple Store, eBay, Twitter, etc.)
 
-Examples for each configuration option for built-in search providers are located in the config/initializer/scumblr.rb file.
+Examples for each configuration option for built-in search providers are located in the config/initializer/scumblr.rb.sample file. Simply rename this file to scumblr.rb and add the appropriate keys/values.
 
 ### Secrets
 
