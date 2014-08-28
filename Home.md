@@ -96,7 +96,7 @@ First you should generate secrets for the Rails Application and Devise:
 
 	rake secret
 	
-Run this command twice. Put on secret on line 7 of config/initializers/secret_token.rb. Put the other on line 7 of config/initializers/devise.rb
+Run this command twice. Put one secret on line 7 of config/initializers/secret_token.rb. Put the other on line 7 of config/initializers/devise.rb
 
 ### Email Notifications/Routing
 
