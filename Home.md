@@ -79,7 +79,7 @@ Now connect to your server on port 3000
 
 ## Additional Configuration
 
-This secion will discuss additional items that should be configured before using Scumblr in production.
+This section will discuss additional items that should be configured before using Scumblr in production.
 
 ### Scumblr Configuration
 
