@@ -55,7 +55,7 @@ From the command line:
 
 From the command line from the Scumblr root folder:
 
-	rails c
+	../.rbenv/versions/2.0.0-p481/bin/rails c
 
 In the console:	
 
