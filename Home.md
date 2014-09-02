@@ -14,7 +14,8 @@ From the command line:
 
 From the command line:
 
-	git clone git://github.com/sstephenson/rbenv.git .rbenv
+	cd ~
+        git clone git://github.com/sstephenson/rbenv.git .rbenv
 	echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 	echo 'eval "$(rbenv init -)"' >> ~/.bashrc
 	exec $SHELL
