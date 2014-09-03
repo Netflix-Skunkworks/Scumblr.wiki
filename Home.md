@@ -514,7 +514,7 @@ Below is a simple sample of a search provider class. This class will not perform
 
 	    def self.options
     	  	{
-        		:max_result=>{name: "Max Results", description: "The maximum number of results to retrieve", required: false},
+        		:max_result=>{name: "Max Results", description: "The maximum number of results to retrieve", required: false}
        		}
     	end
 
