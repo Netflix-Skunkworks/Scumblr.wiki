@@ -507,6 +507,7 @@ This example includes 2 results: one for the Netflix main site and one for the N
 
 Below is a simple sample of a search provider class. This class will not perform a search, but should provide guidence on what a Search Provider class should look like:
 
+```ruby
 	class SearchProvider::FakeSearch < SearchProvider::Provider
     	def self.provider_name
 	      "Fake Search"
@@ -540,7 +541,7 @@ Below is a simple sample of a search provider class. This class will not perform
     	    return results
     	end
 	end
-
+```
 
 
 
