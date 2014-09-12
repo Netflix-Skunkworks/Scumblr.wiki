@@ -276,7 +276,7 @@ This section will walkthrough using the results detail page.
 
 #### Status
 
-At the top of the result view is the status bar. This indicates the current status of the result. A new statuscan be selected by clicking on the desired status. This is meant for a simple, high-level status that can be used to filter/search for results and indicate where in the process the result currently resides. 
+At the top of the result view is the status bar. This indicates the current status of the result. A new status can be selected by clicking on the desired status. This is meant for a simple, high-level status that can be used to filter/search for results and indicate where in the process the result currently resides. 
 
 #### Details
 
@@ -335,18 +335,16 @@ Pulbic filters created by other users can be added to your Saved Filters menu. T
 
 ### Statuses
 
-Statuses allow a flexible way of tracking the high-level state of a given result. Statuses can be created/editted from the "Admin>Statuses" menu at the top of the page. Created/editting statuses required admin privileges on the system.
+Statuses allow a flexible way of tracking the high-level state of a given result. Statuses can be created/edited from the "Admin>Statuses" menu at the top of the page. Created/editing statuses required admin privileges on the system.
 
 Statuses have three fields:
 * Name
 * Closed
 * Invalid
 
-The Closed flag indicates that results in this status should be consided closed. Results that have beed moved into a closed status will be excluded from the results list by default.
+The Closed flag indicates that results in this status should be consirded closed. Results that have been moved into a closed status will be excluded from the results list by default.
 
 The Invalid flag indicates the result was invalid--meaning it's not something you were looking for from the given search. For example, you may have a "False Positive" status. The invalid flag allows tracking which searches are producing high numbers of results that you're not actually interested in.
-
-
 
 ### Dashboard
 
