@@ -6,3 +6,4 @@
   * [[Search Provider|Configuration#Search Providers Configuration]]
     * [[eBay|eBay-Search-Provider-Configuration]]
     * [[Google|Google-Search-Provider-Configuration]]
+    * [[Twitter|Twitter-Search-Provider-Configuration]]
