@@ -4,7 +4,7 @@ You will need to enable the "Custom Search API"
 
 Under "Credentials", you will need to generate a "Public API access" key. The value labeled "API KEY" needs to be configured in your scumblr initializer as follow:
 
-`config.google_developer_key = "<API KEY>"
+`config.google_developer_key = "<API KEY>"`
 
 To create a custom search engine and get your "cx" value, follow the instructions [[here|https://developers.google.com/custom-search/json-api/v1/overview]] for creating a "Custom Search Engine" under "Prerequisites" section. Once you've created a custom search engine, you'll need the "search engine id" (cx). This can be found on the Basic tab of the search engine page, by clicking "Search engine id". This should be configured in the scumblr initializer as follows:
 
