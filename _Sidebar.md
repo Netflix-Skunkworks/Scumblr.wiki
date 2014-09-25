@@ -2,3 +2,7 @@
 * [[Extending Scumblr]]
   * [[Workflows|Extending Scumblr#workflow]]
   * [[Search Providers|Extending Scumblr#search-providers]]
+* [[Configuration]]
+  * [[Search Provider|Configuration#Search Providers Configuration]]
+    * [[eBay|eBay-Search-Provider-Configuration]]
+    * [[Google|Google-Search-Provider-Configuration]]
