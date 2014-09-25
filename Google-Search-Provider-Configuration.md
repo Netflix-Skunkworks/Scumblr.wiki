@@ -14,9 +14,7 @@ If you'd like to search the entire Internet (instead of a specific site or sites
 
 Two other settings "google_application_name" and "google_application_version" can optionally be set. These values will be send to google when a search is performed and prevent deprecation warnings when using the API.
 
-`config.google_application_name = 'Scumblr'`
-
-`config.google_application_version = '1.0'`
-
+    config.google_application_name = 'Scumblr'
+    config.google_application_version = '1.0'
 
 **Note: You will need to restart Scumblr in order for the config change to be picked up.**
