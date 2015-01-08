@@ -1,6 +1,8 @@
 In order to search with Google, you'll need to get a developer key and custom search (cx) id. Instructions for getting these keys are laid out [[here|https://developers.google.com/console/help/new/#generatingdevkeys]]:
 
-You will need to enable the "Custom Search API"
+Once you have generated keys, you must enable (turn "On") access to "Custom Search API" for the key pair from the Google Developer Console.
+
+![Google Developer Console](http://i.snag.gy/oEkgI.jpg)
 
 Under "Credentials", you will need to generate a "Public API access" key. The value labeled "API KEY" needs to be configured in your scumblr initializer as follow:
 
