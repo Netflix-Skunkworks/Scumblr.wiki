@@ -106,6 +106,8 @@ If you plan to use email notifications, you should ensure the default URL option
 	Rails.application.routes.default_url_options[:host] = "scumblr.com"
 	Rails.application.routes.default_url_options[:protocol] = "https"
 
+In addition, you may need to setup configure your Rails environment configuration to allow the application to send email. See instructions here: http://guides.rubyonrails.org/action_mailer_basics.html#action-mailer-configuration
+
 ### Automatic Syncing
 
 In order to allow Scumblr to automatically run searches and send email notifications, you may want to setup cron jobs using the appropriate rake tasks:
@@ -330,8 +332,15 @@ Once a saved filter has been saved, it can be access from the Saved Filters menu
 
 To modify an existing filter, click "Manage" in the Saved Filters menu. Saved Filters can be modified by clicking the "Edit" button or deleted by clicking "Delete".
 
-Pulbic filters created by other users can be added to your Saved Filters menu. To do this, first click "Manage" under the "Saved Filters" menu at the top of the page. From here, at the bottom of this page will be a list of public filters, if any exist. Clicking "Add" next to any of any of these filters will add it to your list (under Saved Filters, Public Filters). 
+Public filters created by other users can be added to your Saved Filters menu. To do this, first click "Manage" under the "Saved Filters" menu at the top of the page. From here, at the bottom of this page will be a list of public filters, if any exist. Clicking "Add" next to any of any of these filters will add it to your list (under Saved Filters, Public Filters). 
 
+#### Email Notification
+
+Notifications of new results can be sent out using Saved Filters. To setup email notifications, create a saved filter with the types of results you want to be notified of (for example Results with the status "New" or results tagged with the "Important" tag.) In the Saved Filter setup page, add the email addresses to be notified in the subscriber field. 
+
+These email addresses should now receive an email when new results match the saved filter.
+
+Note: In order for Scumblr to be able to send notifications, you may need to perform some additional configuration for the application. See the "Email Notifications/Routing" section for more information.
 
 ### Statuses
 
