@@ -116,6 +116,12 @@ In order to allow Scumblr to automatically run searches and send email notificat
 	
 This take will run all the searches and import any new results. It will also generate screenshots of each result, if the integration with Sketchy is configured.
 
+There are also two rake tasks available to run searches and send notifications independently. 
+
+	rake perform_searches # run all searches
+	rake send_email_updates # send notifications
+
+Note: In the sync_all task there is a 1 hour delay to ensure all searches have completed before sending out updates. If these tasks are run sequentially, the notifications may miss some new results (until the next run) if the searches haven't completed.
 
 ### Other Setup
 
