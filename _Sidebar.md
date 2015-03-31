@@ -7,3 +7,4 @@
     * [[eBay|eBay-Search-Provider-Configuration]]
     * [[Google|Google-Search-Provider-Configuration]]
     * [[Twitter|Twitter-Search-Provider-Configuration]]
+  * [[Running with Vagrant]]
