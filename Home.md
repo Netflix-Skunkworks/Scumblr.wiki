@@ -99,14 +99,14 @@ First you should generate secrets for the Rails Application and Devise:
 	
 Run this command twice. Put one secret on line 7 of config/initializers/secret_token.rb. Put the other on line 7 of config/initializers/devise.rb
 
-### Email Notifications/Routing
+### Routing for Email Notifications and Sketchy
 
-If you plan to use email notifications, you should ensure the default URL options are set correctly. This can be done in the config/environments/* files. Placeholders are located at the end of the production.rb and test.rb files. Example:
+If you plan to use email notifications or the sketchy integration, you should ensure the default URL options are set correctly. This can be done in the config/environments/* files. Placeholders are located at the end of the production.rb and test.rb files. Example:
 
 	Rails.application.routes.default_url_options[:host] = "scumblr.com"
 	Rails.application.routes.default_url_options[:protocol] = "https"
 
-In addition, you may need to setup configure your Rails environment configuration to allow the application to send email. See instructions here: http://guides.rubyonrails.org/action_mailer_basics.html#action-mailer-configuration
+The :host option can also use an IP address and/or include the port if non-standard (i.e. "192.168.10.101:3000"). In addition, you may need to setup configure your Rails environment configuration to allow the application to send email. See instructions here: http://guides.rubyonrails.org/action_mailer_basics.html#action-mailer-configuration
 
 ### Automatic Syncing
 
