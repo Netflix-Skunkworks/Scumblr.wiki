@@ -76,7 +76,7 @@ From the command line from the Scumblr root folder:
 	../.rbenv/shims/bundle exec sidekiq -l log/sidekiq.log &
 	../.rbenv/shims/bundle exec rails s &
 	
-Now connect to your server on port 3000
+Now connect to your server on port 3000 (http://localhost:3000 in a browser if running on your local machine).
 
 ## Additional Configuration
 
