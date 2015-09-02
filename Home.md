@@ -89,7 +89,7 @@ Scumblr integrates with other services and APIs in order to find results and gen
 * The URL where Sketchy can be accessed (if using Sketchy to generate screenshots)
 * Keys, Secrets, and IDs for API authentication/authorization (Google, Apple Store, eBay, Twitter, etc.)
 
-Examples for each configuration option for built-in search providers are located in the config/initializer/scumblr.rb.sample file. Simply rename this file to scumblr.rb and add the appropriate keys/values.
+Examples for each configuration option for built-in search providers are located in the config/initializers/scumblr.rb.sample file. Simply rename this file to scumblr.rb and add the appropriate keys/values.
 
 ### Secrets
 
