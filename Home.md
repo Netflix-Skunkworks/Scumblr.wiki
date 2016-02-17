@@ -131,6 +131,7 @@ There are other items that should be considered before deploying Scumblr in a "p
 * Adjusting redis configuration to meet your needs
 * Reviewing and adjusting the Devise configuration if needed
 * Standard hardening for the Ubuntu host
+* Setup [statuses](https://github.com/Netflix/Scumblr/wiki#statuses) for tracking the processing of Results
 
 You may also want to review the app/models/ability.rb file. This file specifies the authorization roles in place. At Netflix, we use a simple admin/normal user scheme. This may not be appropriate for all use cases.
 
