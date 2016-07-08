@@ -21,7 +21,7 @@ From the command line:
 	exec $SHELL
 
 	git clone git://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
-	echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
+	echo 'export PATH="$HOME/.rbenv/shims:$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
 	exec $SHELL
 
 	rbenv install 2.0.0-p481
@@ -56,7 +56,7 @@ From the command line:
 
 From the command line from the Scumblr root folder:
 
-	../.rbenv/versions/2.0.0-p481/bin/rails c
+	rails c
 
 In the console:	
 
@@ -73,8 +73,8 @@ In the console:
 From the command line from the Scumblr root folder:
 
 	redis-server &
-	../.rbenv/shims/bundle exec sidekiq -l log/sidekiq.log &
-	../.rbenv/shims/bundle exec rails s &
+	bundle exec sidekiq -l log/sidekiq.log &
+	bundle exec rails s &
 	
 Now connect to your server on port 3000 (http://localhost:3000 in a browser if running on your local machine).
 
@@ -188,7 +188,7 @@ We'll discuss each of these methods in this section.
 
 Your search should run and once complete you should see results on the results page (if any we're found!)
 
-#### Running All Seaches
+#### Running All Searches
 
 1. From anywhere in Scumblr, click "Searches" on the top menu
 2. Click "Run All Searches"
@@ -201,7 +201,7 @@ All the searches you have configured should run. Once complete you should see id
 
 		rake sync_all
 
-Thils will run all the searches you have configured. Once complete you should see results on the results page.
+This will run all the searches you have configured. Once complete you should see results on the results page.
 
 ## Results
 
@@ -231,7 +231,7 @@ If a result has screenshots attached (either manually added or synced with Sketc
 
 On the right side of the results list page is the filter/action panel. This section allows performing granular filtering for specific results.
 
-From here it is possible to serach based on:
+From here it is possible to search based on:
 
 * URL
 * Title
@@ -240,13 +240,13 @@ From here it is possible to serach based on:
 * Status
 * Search
 * Workflow Flag
-* Worklow Stage
+* Workflow Stage
 
-It is also possible to incidcate whether "Closed" results should be included in the list. A closed result is an result whose status has been indicated to be a closed status. (More about Statuses in the relevant section below.) In order to perform a search, fill out the fields you're interested in and click "Search". Multiple filter attributes can be used and will be treated as "and" conditions. For example if you search for "facebook" in the URL field and "Investigating" in the Status field, you will get all the results with facebook in the URL that are also currently in the "Investigating" status.
+It is also possible to indicate whether "Closed" results should be included in the list. A closed result is an result whose status has been indicated to be a closed status. (More about Statuses in the relevant section below.) In order to perform a search, fill out the fields you're interested in and click "Search". Multiple filter attributes can be used and will be treated as "and" conditions. For example if you search for "facebook" in the URL field and "Investigating" in the Status field, you will get all the results with facebook in the URL that are also currently in the "Investigating" status.
 
 If multiple entries are searched in the multi-search boxes (Tags, Assignee, Status, Search, Workflow Flag, and Workflow Stage), these will be treated as an "or" condition. For example if you search for "John" and "Cindy" in the Assignee field (assuming these were users of the system), you will get a list of all results assigned to either John OR Cindy.
 
-Important: Filters will persist between requests. In other words if you navigate away from the results list (into a result's detail page for example), when you return to the result's list your filter will remain intact. If you want to remove your filter and see all results click "Clear Search". When results are filtered this will be indicated in the result count displayed at the top of the result list table. For example, the result count may indicate "Displaying 1 result (1000 results filtered)". This would mean that 1 result meets your search criteria while another 1000 have been filtered from view.
+Important: Filters will persist between requests. In other words if you navigate away from the results list (into a result's detail page for example), when you return to the results list your filter will remain intact. If you want to remove your filter and see all results click "Clear Search". When results are filtered this will be indicated in the result count displayed at the top of the result list table. For example, the result count may indicate "Displaying 1 result (1000 results filtered)". This would mean that 1 result meets your search criteria while another 1000 have been filtered from view.
 
 ##### Action Panel
 
@@ -315,7 +315,7 @@ Note: a user must exist on the system to be used as an assignee.
 
 If Scumblr is configured to send email messages, it is possible to subscribe to a result to receive an email when updates occur. To do this, click the "Subscribe" link. Once subscribed you can unsubscribe by clicking "Unsubscribe".
 
-The number to the right of the "Subscribe/Unsubscibe" link indicates how many users are currently subscribed. Clicking this number will show a list of subscribed users and allow adding a new subscriber (including someone besides yourself) or removing existing subscribers.
+The number to the right of the "Subscribe/Unsubscribe" link indicates how many users are currently subscribed. Clicking this number will show a list of subscribed users and allow adding a new subscriber (including someone besides yourself) or removing existing subscribers.
 
 #### Tags
 
