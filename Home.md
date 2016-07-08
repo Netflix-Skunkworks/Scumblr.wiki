@@ -56,7 +56,7 @@ From the command line:
 
 From the command line from the Scumblr root folder:
 
-	rails c
+	bundle exec rails c
 
 In the console:	
 
