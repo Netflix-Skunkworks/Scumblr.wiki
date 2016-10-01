@@ -123,7 +123,14 @@ ruby -v
 rbenv rehash
     ```
 
-2. Run the following commands to install required gems
+2. Get the 2.0 Scumblr code:
+
+    ```
+git fetch --tags
+git checkout tags/v2.0
+    ```
+
+3. Run the following commands to install required gems
 
     ```
 gem install bundler --no-ri --no-rdoc
@@ -131,12 +138,7 @@ gem install sidekiq --no-ri --no-rdoc
 rbenv rehash
     ```
 
-3. Get the 2.0 Scumblr code:
 
-    ```
-git fetch --tags
-git checkout tags/v2.0
-    ```
 
 4. Update the Gem bundle
 
