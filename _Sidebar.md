@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Upgrading|Upgrading-From-Scumblr-1.X]]
 * [[Extending Scumblr]]
   * [[Workflows|Extending Scumblr#workflow]]
   * [[Search Providers|Extending Scumblr#search-providers]]
