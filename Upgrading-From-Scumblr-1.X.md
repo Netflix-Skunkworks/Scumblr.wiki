@@ -43,6 +43,7 @@ The new version of Scumblr requires Postgres 9.4+. Please follow the instruction
 ## Create a dump of current data
 
 1. Run the following command:
+
     ```
 rake db:data:dump
     ```
@@ -54,6 +55,7 @@ rake db:data:dump
 **Note:** This step can be skipped if you have an existing Postgres database server you intend to use
 
 1. Run the following commands to install Postgres
+
     ```
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
 wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -
@@ -63,11 +65,13 @@ sudo apt-get install postgresql-9.5 libpq-dev
     ```
 
 2. Create a database user (replace "scumblr" with the username you want) 
+
     ```
 sudo -u postgres createuser scumblr -s
     ```
 
 3. Set a password for the user (replace "scumblr" with the username you used) 
+
     ```
 sudo -u postgres psql
 \password scumblr
@@ -81,6 +85,7 @@ sudo -u postgres psql
 **Note:** You can skip this step if you are using an existing database.
 
 1. Update your database configuration file (config/database.yml) to point to your new database. Example:
+
     ```
 development:
  adapter: postgresql
@@ -98,6 +103,7 @@ development:
 **Note:** You can skip this step if you are using an existing database.
 
 1. Run the following commands:
+
     ```
 # Create the blank database specified in the database.yaml file
 rake db:create
@@ -109,6 +115,7 @@ rake db:load
 # Update system
 
 1. Run the following commands to install Ruby 2.3.1 (assuming rbenv used)
+
     ```
 rbenv install 2.3.1
 rbenv global 2.3.1
@@ -117,6 +124,7 @@ rbenv rehash
     ```
 
 2. Run the following commands to install required gems
+
     ```
 gem install bundler --no-ri --no-rdoc
 gem install sidekiq --no-ri --no-rdoc
@@ -124,22 +132,26 @@ rbenv rehash
     ```
 
 3. Get the 2.0 Scumblr code:
+
     ```
 git fetch --tags
 git checkout tags/v2.0
     ```
 
 4. Update the Gem bundle
+
     ```
 bundle install
     ```
 
 5. Update the database
+
     ```
 rake db:migrate
     ```
 
 # Restart Scumblr
+
     ```
 redis-server &
 bundle exec sidekiq -l log/sidekiq.log &
