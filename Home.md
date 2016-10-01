@@ -33,12 +33,12 @@ From the command line:
 
 	gem install bundler --no-ri --no-rdoc
 	rbenv rehash
-	gem install rails -v 4.0.9 
+	gem install rails -v 4.0.9 --no-ri --no-rdoc
 
 ## Install Application Dependencies
 	
 	sudo apt-get install redis-server
-	gem install sidekiq
+	gem install sidekiq --no-ri --no-rdoc
 	rbenv rehash
 
 ## Setup Application
