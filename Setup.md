@@ -103,7 +103,7 @@ bundle install
 ## Setup Database
 
 
-1. Edit the database.yml to point to your database. Example:
+1. Edit the database.yml to point to your database. Example (update to match your username, password, host and database name):
 
     ```
 development:
