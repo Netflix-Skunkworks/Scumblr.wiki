@@ -4,6 +4,12 @@ This section will walkthrough a basic setup for Scumblr 2.0 on a base Ubuntu 14.
 
 **Note:** If you're upgrading from a previous version of Scumblr. See the [[upgrade instructions|Upgrading-From-Scumblr-1.X]]
 
+**Note:** If you're setting up a system for testing/development you can run the following to set an environment variable that specifies to operate in the development environment:
+
+```
+export RAILS_ENV=development
+```
+
 ## Install Prerequisites
 
 1. From the command line run the following commands
