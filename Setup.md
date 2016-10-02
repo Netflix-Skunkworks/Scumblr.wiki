@@ -107,8 +107,8 @@ bundle install
 
     ```
 development:
-    adapter: postgresql
-    host: localhost
+        adapter: postgresql
+        host: localhost
     port: 5432
     username: scumblr
     password: scumblr
