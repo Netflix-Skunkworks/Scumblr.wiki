@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Setup|Setup]]
 * [[Upgrading|Upgrading-From-Scumblr-1.X]]
 * [[Extending Scumblr]]
   * [[Workflows|Extending Scumblr#workflow]]
