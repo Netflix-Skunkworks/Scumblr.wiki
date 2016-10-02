@@ -101,14 +101,14 @@ bundle install
 
     ```
 development:
- adapter: postgresql
- host: localhost
- port: 5432
- username: scumblr
- password: scumblr
- database: scumblr_dev
- pool: 5
- timeout: 5000
+  adapter: postgresql
+  host: localhost
+  port: 5432
+  username: scumblr
+  password: scumblr
+  database: scumblr_dev
+  pool: 5
+  timeout: 5000
     ```
 
 2. Create the database
