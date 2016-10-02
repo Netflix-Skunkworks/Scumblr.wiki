@@ -144,7 +144,7 @@ user.save
     ```
 redis-server &
 bundle exec sidekiq -l log/sidekiq.log &
-bundle exec rails s &
+bundle exec rails s -b 0.0.0.0 &
     ```
 
 2. Now connect to your server on port 3000 (http://localhost:3000 in a browser if running on your local machine).
