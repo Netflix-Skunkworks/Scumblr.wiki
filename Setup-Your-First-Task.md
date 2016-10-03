@@ -55,12 +55,20 @@ You should now be able to run the task against all of your existing results.  Cl
 
 ![](http://i.imgur.com/caNQava.png)
 
-
 After the tasks completes, there are a number of ways you can review the results.  Let's refresh the Task page we were currently on and take a look at the Task Execution Summary and Details sections:
 
 ![](http://i.imgur.com/0bXLjKh.png)
 
-This will show us if the task generated any errors or warning messages as well if it created any new results or updated existing results.  Since we went ahead and already created our 
+This will show us if the task generated any errors or warning messages as well if it created any new results or updated existing results.  We can see that a result was updated in the Task Execution Summary, so let's click that link.  
+
+We are now redirected to the Results view page.  Let's click the drop down arrow on the left of the result to get an idea of what may have been identified.  Click the Vulnerability accordion and expand out any findings.  
+
+![](http://i.imgur.com/jHzRjVO.png)
+
+We can now see that we identified a Server banner, and we see a snippet of source code around the match.  We also see that the match occurred in the headers from the http response.  
+
+## What's Next?
+At this point, hopefully we have you hooked on how powerful Scumblr could be.  We recommend you take a look at the videos in the 'common use cases' section <link>.  
 
 
 
