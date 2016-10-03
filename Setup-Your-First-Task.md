@@ -8,7 +8,12 @@ Click the "New Result" button found on the Results page.  Next fill out the form
 
 ![](http://i.imgur.com/U8y2uYu.png)
 
+You should now see the Result you just created:
 
+![](http://i.imgur.com/JSwTMTd.png)
+
+## Registering A Task
+Tasks can be used for a number of different functions in Scumblr.  For this example, we are going to leverage the [https://github.com/Netflix/Scumblr2/wiki/Curl-Analyzer](Curl Analyzer)
 
 ### Manual Results
 Manual results can be created a number of different ways:
