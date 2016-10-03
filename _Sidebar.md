@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Setting Up Scumblr 2.0 (New Install)]]
-* [[Upgrading|Upgrading-From-Scumblr-1.X]]
+* [[Upgrading To Scumblr 2.0 From Scumblr 1.X]]
 * [[Extending Scumblr]]
   * [[Workflows|Extending Scumblr#workflow]]
   * [[Search Providers|Extending Scumblr#search-providers]]
