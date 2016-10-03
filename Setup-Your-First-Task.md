@@ -1,6 +1,8 @@
 # Overview
 After you have setup and configured Scumblr, let's walk through how you can setup your first task.  We use Tasks in Scumblr to perform search operations to create new results, analysis of result data (static, dynamic, etc.), and other administrative functions (removing old events/logs from Scumblr, etc.).  More information on tasks can be found on the [Tasks wikipage](http://github.com/Netflix/Scumblr2/wiki/tasks).  
 
+For this exercise, we'll work on setting up a task which will allow us to identify results which are disclosing an Apache banner.  
+
 ## Create A Result
 For this example, we'll run an analyzer task against an existing result within Scumblr.  Results can be crated a number of ways in Scumblr as described below.  For now, let's go ahead and create a result manually through the UI.
 
@@ -13,7 +15,65 @@ You should now see the Result you just created:
 ![](http://i.imgur.com/JSwTMTd.png)
 
 ## Registering A Task
-Tasks can be used for a number of different functions in Scumblr.  For this example, we are going to leverage the [https://github.com/Netflix/Scumblr2/wiki/Curl-Analyzer](Curl Analyzer)
+Tasks can be used for a number of different functions in Scumblr.  For this example, we are going to leverage the [https://github.com/Netflix/Scumblr2/wiki/Curl-Analyzer](Curl Analyzer) task.  The Curl Analyzer task can be used to perform a curl against a Result and search through http response for specific status codes or strings.  
+
+Navigate to the Tasks page and click the `New Task` button on the bottom of the page.  
+
+Next, select the Task type from the dropdown menu (`Curl Analyzer`).  Once you select the task, all of the task required and optional fields will be displayed.  
+
+![](http://i.imgur.com/HNpaT87.png)
+
+Let's step through all of the configuration options you'll need to set for this exercise.  It should be noted all fields contain a helpful tooltip if you are uncertain about the expected input:
+
+![](http://i.imgur.com/tx2sGwX.png)
+
+For the sake of this example, we will just focus on the required fields:
+
+### Name
+Specify a name for your task, I suggest the task type and some useful context on the task (exp. `Curl - Identify Apache Banners`
+
+### Group
+A group is a collection of tasks that run asynchronously.  Once all tasks in a Group complete, the next group executes.  For this example, let's select `Group 1`.  
+
+### Finding Severity
+Here we can specify the severity if this analyzer identifies a match.  Since this is more of an observation as opposed to a low, medium, or high risk issue, let's set the severity type as `observation`.
+
+### Curl Command
+This is where you can specify the curl command you'd like to run against Results.  Scumblr needs to understand where to inject the Result url into the command, so use the result placeholder: `$$result$$`.  
+
+For an example, here is a curl command you can use which will give you verbose headers and follow redirects.  
+
+`curl -i -s -k -L -X 'GET' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.11; rv:42.0) Gecko/20100101 Firefox/42.0' '$$result$$'`
+
+### Response String
+Specify a string or a regular expression to match against the http response headers or body from the curl command executed against the result.  For this example, let's set our string to `Apache`.  
+
+You should now be able to save the task.
+
+## Run the Task
+You should now be able to run the task against all of your existing results.  Click the `Run Now` button to trigger execution of the Task.  
+
+![](http://i.imgur.com/caNQava.png)
+
+
+After the tasks completes, there are a number of ways you can review the results.  Let's refresh the Task page we were currently on and take a look at the Task Execution Summary and Details sections:
+
+![](http://i.imgur.com/0bXLjKh.png)
+
+This will show us if the task generated any errors or warning messages as well if it created any new results or updated existing results.  Since we went ahead and already created our 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Manual Results
 Manual results can be created a number of different ways:
