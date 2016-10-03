@@ -4,5 +4,24 @@ After you have setup and configured Scumblr, let's walk through how you can setu
 ## Create A Result
 For this example, we'll run an analyzer task against an existing result within Scumblr.  Results can be crated a number of ways in Scumblr:
 
-1. Manual result
-![New Result](http://i.imgur.com/KCjnjEi.png)
+### Manual Results
+Manual results can be created a number of different ways:
+
+1.  Clicking the "New Result" button found on the Results page
+![](http://i.imgur.com/eHZnNI2.png)
+
+2.  Clicking the "Bulk Add Results" button and providing a new-line delimited list of FQDNs.  You can optionally Tag these results as well.  
+![](http://i.imgur.com/LrWdam4.png)
+
+3.  You can use the rails console to create results manually:
+
+```bash
+cd /path/scumblr
+rails c
+```
+
+```ruby
+res = Result.new(url: "https://www.netflix.com", title: "https://www.netflix.com", domain: "www.netflix.com")
+res.save
+```
+
