@@ -39,57 +39,56 @@ When you view that page you should see something similar which contains all of t
 
 ```json
 {
-vulnerabilities: [
-{
-id: "93b3a646767263013680688d81e8844f",
-url: "http://www.scottbehrens.com",
-term: "Apache",
-type: ""Apache" - Headers Match",
-after: {
-7: "Last-Modified: Tue, 02 Sep 2014 15:57:58 GMT",
-8: "ETag: &quot;3411-502172ef0e7b9&quot;",
-9: "Accept-Ranges: bytes"
-},
-before: {
-3: "Connection: keep-alive",
-4: "Keep-Alive: timeout=15",
-5: "Date: Mon, 03 Oct 2016 20:51:06 GMT"
-},
-source: [
-"curl"
-],
-status: "Open",
-payload: "",
-task_id: "70",
-severity: "observation",
-identified: "2016-10-03T20:51:07.618+00:00",
-key_suffix: "test",
-line_number: 6,
-status_code: "200",
-code_fragment: "Server: Apache",
-attack_vectors: [ ],
-match_location: "headers"
-}
-],
-vulnerability_count: {
-low: 0,
-high: 0,
-open: 1,
-closed: 0,
-medium: 0,
-source: {
-curl: 1
-},
-task_id: {
-70: 1
-},
-critical: 0,
-key_suffix: {
-test: 1
-},
-observation: 1,
-informational: 0
-}
+  vulnerabilities: [{
+    id: "93b3a646767263013680688d81e8844f",
+    url: "http://www.scottbehrens.com",
+    term: "Apache",
+    type: ""
+    Apache " - Headers Match",
+    after: {
+      7: "Last-Modified: Tue, 02 Sep 2014 15:57:58 GMT",
+      8: "ETag: &quot;3411-502172ef0e7b9&quot;",
+      9: "Accept-Ranges: bytes"
+    },
+    before: {
+      3: "Connection: keep-alive",
+      4: "Keep-Alive: timeout=15",
+      5: "Date: Mon, 03 Oct 2016 20:51:06 GMT"
+    },
+    source: [
+      "curl"
+    ],
+    status: "Open",
+    payload: "",
+    task_id: "70",
+    severity: "observation",
+    identified: "2016-10-03T20:51:07.618+00:00",
+    key_suffix: "test",
+    line_number: 6,
+    status_code: "200",
+    code_fragment: "Server: Apache",
+    attack_vectors: [],
+    match_location: "headers"
+  }],
+  vulnerability_count: {
+    low: 0,
+    high: 0,
+    open: 1,
+    closed: 0,
+    medium: 0,
+    source: {
+      curl: 1
+    },
+    task_id: {
+      70: 1
+    },
+    critical: 0,
+    key_suffix: {
+      test: 1
+    },
+    observation: 1,
+    informational: 0
+  }
 }
 ```
 
