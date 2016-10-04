@@ -37,7 +37,7 @@ https://www.your_scumblr.com/results/<result_id>/get_metadata.json
 
 When you view that page you should see something similar which contains all of the REsult metadata:
 
-```json
+```js
 {
   vulnerabilities: [{
     id: "93b3a646767263013680688d81e8844f",
