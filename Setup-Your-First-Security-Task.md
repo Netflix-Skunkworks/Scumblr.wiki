@@ -68,4 +68,4 @@ We are now redirected to the Results view page.  Let's click the drop down arrow
 We can now see that we identified a Server banner, and we see a snippet of source code around the match.  We also see that the match occurred in the headers from the http response.  
 
 ## What's Next?
-At this point, hopefully we have you hooked on how powerful Scumblr could be.  We recommend you take a look at the videos in the 'common use cases' section <link>.  
+At this point, hopefully we have you hooked on how with a few clicks you can set up powerful proactive monitoring of your environment.  We recommend you take a look at the videos in the 'common use cases' section <link>.  
