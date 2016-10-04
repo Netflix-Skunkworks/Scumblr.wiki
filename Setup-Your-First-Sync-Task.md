@@ -1,7 +1,7 @@
 # Overview
-A typical workflow with Scumblr looks like the following:
+We discussed in the [High Level Overview](https://github.com/Netflix/Scumblr2/wiki/High-Level-Overview) section of the wiki on the typical workflow for Scumblr.  To recap:
 
-1. Scumblr creates Results either manually or using a search or sync task.  
+1. Scumblr creates Results either manually or using a search, sync, or security task.  
 2. Scumblr perform security tasks against these results, which may result in the creation of vulnerabilities or enrichment of result metadata
 3. Saved Result filters are created to help you narrow down your result searches to the things you care about the most.  
 4. When the security tasks find interesting things, Scumblr users triage, ticket, and define workflows/statuses to track these results and findings.
