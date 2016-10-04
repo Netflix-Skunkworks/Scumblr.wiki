@@ -11,7 +11,7 @@ To populate some Results in your Scumblr, let's setup a Github Sync Task, which 
 ## Register a Github Sync Task
 Navigate to the Tasks page within Scumblr and click the `Create Task` button.  On the Create Task page, navigate to `Task Type` and select `Github Repo Sync`.  You'll see a number of options which you can set for this sync.  
 
-![](http://i.imgur.com/jHzRjVO.png)
+![](http://i.imgur.com/u6M9i3U.png)
 
 Let's step through what each option means:
 
