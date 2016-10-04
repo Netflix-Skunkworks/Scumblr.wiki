@@ -16,7 +16,7 @@ Navigate to the Tasks page within Scumblr and click the `Create Task` button.  O
 Let's step through what each option means:
 
 ### Name
-Specify a name for your task, I suggest the task type and some useful context on the task (exp. `Github - NetflixUI Sync`
+Specify a name for your task, I suggest the task type and some useful context on the task (exp. `Github - NetflixUI Sync`)
 
 ### Group
 A group is a collection of tasks that run asynchronously.  Once all tasks in a Group complete, the next group executes.  For this example, let's select `Group 1`.  
