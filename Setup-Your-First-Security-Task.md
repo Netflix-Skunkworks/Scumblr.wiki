@@ -1,5 +1,5 @@
 # Overview
-After you have setup and configured Scumblr, let's walk through how you can setup your first task.  We use Tasks in Scumblr to perform searches and syncs of data sources such as dns entries in Route53 or Github repositories, analysis of result data (static, dynamic, etc.) using security tasks, and other administrative functions (removing old events/logs from Scumblr, etc.) using maintenance tasks.  More information on tasks can be found on the [Tasks wikipage](http://github.com/Netflix/Scumblr2/wiki/tasks).  
+After you have setup and configured Scumblr, let's walk through how you can setup your first task.  We use tasks in Scumblr to perform searches and syncs of data sources such as dns entries in Route53 or Github repositories, analysis of result data (static, dynamic, etc.) using security tasks, and other administrative functions (removing old events/logs from Scumblr, etc.) using maintenance tasks.  More information on tasks can be found on the [Tasks wikipage](http://github.com/Netflix/Scumblr2/wiki/tasks).  
 
 For this exercise, we'll work on setting up a task which will allow us to identify results which are disclosing an Apache banner.  
 
@@ -19,7 +19,7 @@ Tasks can be used for a number of different functions in Scumblr.  For this exam
 
 Navigate to the Tasks page and click the `New Task` button on the bottom of the page.  
 
-Next, select the Task type from the dropdown menu (`Curl Analyzer`).  Once you select the task, all of the task required and optional fields will be displayed.  
+Next, select the Task Type from the dropdown menu (`Curl Analyzer`).  Once you select the task, all of the task required and optional fields will be displayed.  
 
 ![](http://i.imgur.com/HNpaT87.png)
 
