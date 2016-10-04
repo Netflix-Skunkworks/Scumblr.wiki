@@ -4,7 +4,7 @@ After you have setup and configured Scumblr, let's walk through how you can setu
 For this exercise, we'll work on setting up a task which will allow us to identify results which are disclosing an Apache banner.  
 
 ## Create A Result
-For this example, we'll run an analyzer task against an existing result within Scumblr.  Results can be crated a number of ways in Scumblr as described below.  For now, let's go ahead and create a result manually through the UI.
+For this example, we'll run an security task against an existing result within Scumblr.  Results can be crated a number of ways in Scumblr as described below.  For now, let's go ahead and create a result manually through the UI.
 
 Click the "New Result" button found on the Results page.  Next fill out the form including the Url and Title (they should match and include the FQDN).  
 
@@ -15,7 +15,7 @@ You should now see the Result you just created:
 ![](http://i.imgur.com/JSwTMTd.png)
 
 ## Registering A Task
-Tasks can be used for a number of different functions in Scumblr.  For this example, we are going to leverage the [https://github.com/Netflix/Scumblr2/wiki/Curl-Analyzer](Curl Analyzer) task.  The Curl Analyzer task can be used to perform a curl against a Result and search through http response for specific status codes or strings.  
+Tasks can be used for a number of different functions in Scumblr.  For this example, we are going to leverage the [https://github.com/Netflix/Scumblr2/wiki/Curl-Analyzer](Curl Analyzer) task.  The Curl Analyzer security task can be used to perform a curl against a Result and search through http response for specific status codes or strings.  
 
 Navigate to the Tasks page and click the `New Task` button on the bottom of the page.  
 
@@ -36,7 +36,7 @@ Specify a name for your task, I suggest the task type and some useful context on
 A group is a collection of tasks that run asynchronously.  Once all tasks in a Group complete, the next group executes.  For this example, let's select `Group 1`.  
 
 ### Finding Severity
-Here we can specify the severity if this analyzer identifies a match.  Since this is more of an observation as opposed to a low, medium, or high risk issue, let's set the severity type as `observation`.
+Here we can specify the severity if this security task identifies a match.  Since this is more of an observation as opposed to a low, medium, or high risk issue, let's set the severity type as `observation`.
 
 ### Curl Command
 This is where you can specify the curl command you'd like to run against Results.  Scumblr needs to understand where to inject the Result url into the command, so use the result placeholder: `$$result$$`.  
