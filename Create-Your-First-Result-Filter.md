@@ -35,7 +35,7 @@ First navigate to the original Result we identified in the Search.  Click on the
 
 https://www.your_scumblr.com/results/<result_id>/get_metadata.json
 
-When you view that page you should see something similar which contains all of the REsult metadata:
+When you view that page you should see something similar which contains all of the Result metadata:
 
 ```js
 {
@@ -92,26 +92,28 @@ When you view that page you should see something similar which contains all of t
 }
 ```
 
+We can build search filters based on any of this data.  As you can imagine this becomes very powerful when we start running many different task types as well as the same task types with different settings.  
+
+For our example, let's consider showing the count of observational vulnerabilities and open vulnerabilities. 
+
+First enable the `Save columns?` toggle.  
+
+You can then add the following to the Index Columns section under Metadata
+
+`vulnerability_count:open` `vulnerability_count:observation` 
+
+![](http://i.imgur.com/YztfqIe.png)
+
+Next click `Update Saved Filter`.  
+
+### Load the Saved Filter
+Now you can select your Saved Filter from the Result Filter dropdown.  Once selected, you should see the expected results with a newly customized view to give you more context.  
+
+![](http://i.imgur.com/OYBDhfT.png)
 
 
-
-
-You can click "Search" to preview the results if you'd like, but this is not necessary. When you're ready to save your filter, click the save button. This will allow to to fill in additional options about the search include a name which will be used to refer to the saved filter, a list of subscribers to notify when new matching results are identified, and whether you want to share the filter with other users of the application. When you're happy with your saved filter, click "Create Saved Filter".
-
-
-
-
-
-
-
-
-
-
-
-
-
-Once a saved filter has been saved, it can be access from the Saved Filters menu at the top of the page. Clicking on the filter name will take you to the current results for that saved filter.
-
+### Modify a Saved Filter
 To modify an existing filter, click "Manage" in the Saved Filters menu. Saved Filters can be modified by clicking the "Edit" button or deleted by clicking "Delete".
 
+### Public Filters
 Public filters created by other users can be added to your Saved Filters menu. To do this, first click "Manage" under the "Saved Filters" menu at the top of the page. From here, at the bottom of this page will be a list of public filters, if any exist. Clicking "Add" next to any of any of these filters will add it to your list (under Saved Filters, Public Filters).
