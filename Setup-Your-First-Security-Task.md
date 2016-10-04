@@ -1,5 +1,5 @@
 # Overview
-After you have setup and configured Scumblr, let's walk through how you can setup your first task.  We use Tasks in Scumblr to perform search operations to create new results, analysis of result data (static, dynamic, etc.), and other administrative functions (removing old events/logs from Scumblr, etc.).  More information on tasks can be found on the [Tasks wikipage](http://github.com/Netflix/Scumblr2/wiki/tasks).  
+After you have setup and configured Scumblr, let's walk through how you can setup your first task.  We use Tasks in Scumblr to perform searches and syncs of data sources such as dns entries in Route53 or Github repositories, analysis of result data (static, dynamic, etc.) using security tasks, and other administrative functions (removing old events/logs from Scumblr, etc.) using maintenance tasks.  More information on tasks can be found on the [Tasks wikipage](http://github.com/Netflix/Scumblr2/wiki/tasks).  
 
 For this exercise, we'll work on setting up a task which will allow us to identify results which are disclosing an Apache banner.  
 
@@ -69,41 +69,3 @@ We can now see that we identified a Server banner, and we see a snippet of sourc
 
 ## What's Next?
 At this point, hopefully we have you hooked on how powerful Scumblr could be.  We recommend you take a look at the videos in the 'common use cases' section <link>.  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Manual Results
-Manual results can be created a number of different ways:
-
-1.  Clicking the "New Result" button found on the Results page
-
-![](http://i.imgur.com/eHZnNI2.png)
-
-2.  Clicking the "Bulk Add Results" button and providing a new-line delimited list of FQDNs.  You can optionally Tag these results as well.  
-
-![](http://i.imgur.com/LrWdam4.png)
-
-3.  You can use the rails console to create results manually:
-
-```bash
-cd /path/scumblr
-rails c
-```
-
-```ruby
-res = Result.new(url: "https://www.netflix.com", title: "https://www.netflix.com", domain: "www.netflix.com")
-res.save
-```
-
-### Search Results
