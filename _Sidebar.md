@@ -6,6 +6,7 @@
   * [[Setup Your First Sync Task|Setup-Your-First-Sync-Task]]
   * [[Create Your First Result Filter|Create-Your-First-Result-Filter]]
   * [[Create Statuses To Track Your Results|Create-Statuses-To-Track-Your-Results]]
+  * [[Working With Result Vulnerabilities|Work-With-Result-Vulnerabilities]]
 * [[Extending Scumblr]]
   * [[Workflows|Extending Scumblr#workflow]]
   * [[Search Providers|Extending Scumblr#search-providers]]
