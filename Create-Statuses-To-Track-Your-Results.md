@@ -43,4 +43,4 @@ Set name to `Closed`, toggle the `Closed` boolean
 ### Working with Statuses
 Now that you have created some statuses, you can navigate to a result and click the Statuses to help you track your results and work with filters.  
 
-![](http://i.imgur.com/h6mFpSO.png)
+![](http://i.imgur.com/ecCiDsy.png)
