@@ -69,22 +69,22 @@ Here's a screenshot of our Result we used during the Getting Started guide:
 
 ### Metadata Quick Reference
 
-`{vulnerabilities: [{some_key: bar, ...}}` - To search for if a metadata key is present, you can just search for the `key name`
+To search for if a metadata key is present, you can just search for the `key name`
 
 ```
 vulnerabilities
 ```
 
-`{some_item: {some_key: bar, ...}}` -  To search for a hash within a hash, you can use the `:` delimiter 
+To search for a key within a nested hash, you can use the `:` delimiter 
 
 ```
-some_item:some_key
+key_1:nested_key_1
 ```
 
-`vulnerability_count: {low: 1}` - To search for a numerical value you can use the >=, >, <=, < == != booleans
+To search for a numerical value you can use the >=, >, <=, < == != booleans
 
 ```
-vulnerability_count:low>=1
+vulnerability_count:open>=1
 ```
 
 You can also search for the absence of a key such as:
@@ -94,27 +94,31 @@ You can also search for the absence of a key such as:
 ```
 
 `{some_key: {nested_key: ["element1","element2","element3"]}}`
-To search for an element in an array, you can use the jsonb operator @>
+To search for an element in an array nested in a hash, you can use the jsonb operator @>
 
 ```
 some_key:nested_key@>["element1"]
 ```
 
+More examples coming soon.
 
 
+### Real World Examples
 
+#### Show Me Results With Vulnerabilities
 
-Let's walk through how we may perform some searches using the data represented here.  It should be noted that to fully demonstrate the power of this search it's important to have a variety of security tasks configured and results to perform security operations against.  
+`vulnerabilities`
 
-For each example below, you should be able to paste the code into your Metadata text field and perform the search. 
+#### Show Me Results With High Risk Vulnerabilities
 
+`vulnerability_count:high>0`
 
+#### Show Me Results That Were Created Or Updated By Task 3
 
-### Show me results with Vulnerabilities
+`vulnerability_count:task_id:3`
 
-`Vulnerabilities`
+#### Show Me Results That Do Not Contain Vulnerabilities
 
-
-
+`!vulnerabilities`
 
 ## 
