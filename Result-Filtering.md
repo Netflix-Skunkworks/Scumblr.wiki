@@ -93,11 +93,10 @@ You can also search for the absence of a key such as:
 !vulnerabilities
 ```
 
-`{some_key: {nested_key: ["element1","element2","element3"]}}`
-To search for an element in an array nested in a hash, you can use the jsonb operator @>
+To search for an element in an array nested in a nested hash, you can use the jsonb operator @>
 
 ```
-some_key:nested_key@>["element1"]
+top_key:nested_key@>["element1"]
 ```
 
 More examples coming soon.
