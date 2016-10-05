@@ -82,7 +82,7 @@ Github - Find Rails Projects
 Brakeman - Rails Static Code Analyzer
 
 ### Using Filters for Tasks
-When creating tasks, you may have results you don't want to run Security tasks against.  You can use Result Filters to seed your Task which will speed up Task execution time and ensure only results you care about are being checked.  Similarly event filters can be used to also 
+When creating tasks, you may have results you don't want to run Security tasks against.  You can use Result Filters to seed your Task which will speed up Task execution time and ensure only results you care about are being checked.  Similarly event filters can be used to seed Tasks.   
 
 ## List Tasks
 You can list tasks by navigating to the /tasks route of your Scumblr instance.  You can click the Arrow dropdowns to expand out more details on the Task.  
