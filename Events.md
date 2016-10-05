@@ -45,17 +45,17 @@ You can filter for events after this time.  The tooltip provided will show you t
 #### Result Filter
 You can filter for events based on a specified Result Filter.  
 
-### Saved Event Filters
+## Saved Event Filters
 Similarly to Result Filters, you can Save event filters and share them publically, setup email subscriptions, and use them to seed Results to tasks.  
 
 ![](http://i.imgur.com/pptggVf.png)
 
-### Manage Event Filters
+## Manage Event Filters
 Similarly to managing Result Filters, you can select the Event Filter dropdown and click Manage.  Here you can perform CRUD operations against your saved Event Filters.
 
 ![](http://i.imgur.com/TneWYSR.png)
 
-### Event Details
+## Event Details
 If you click on an event id in the Event View, you can get more details on the event.  An example error event can be seen below:
 
 ![](http://i.imgur.com/KnntIDh.png)
