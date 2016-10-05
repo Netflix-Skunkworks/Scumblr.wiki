@@ -65,6 +65,25 @@ The following Search tasks are provided:
 * RSS Feeds (useful for full disclosure searches)
 * YouTube
 
+## Create a Task
+You can navigate to /tasks view and click the "New Task" button.
+
+Tasks have a number of required and optional fields.  The most important ones being the Task `Name` and Task `Group`. 
+
+### Task Groups
+Task Groups provide a way to run asynchronous batches of Tasks.  Tasks in Group 1 must completed before tasks in Group 2 will execute. This can be useful if you have tasks that are dependent on each other.  As an example you could iamgine the following:
+
+**Group 1**
+
+Github - Find Rails Projects
+
+**Group 2**
+
+Brakeman - Rails Static Code Ananlyzer
+
+
+
+
 ## List Tasks
 You can list tasks by navigating to the /tasks route of your Scumblr instance.  You can click the Arrow dropdowns to expand out more details on the Task.  
 
@@ -82,5 +101,8 @@ This contains the last status message, how long the task took to complete, and w
 
 ### Task Configuration
 A simple overview on how you have configured your task.  
+
+### Events
+Events will show you associated Events with the task.
 
 
