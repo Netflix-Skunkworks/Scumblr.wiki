@@ -26,7 +26,7 @@ Security tasks are used to perform security checks or metadata collection agains
 The curl security task is the swiss army knife of Scumblr.  The curl task allows you to specify a curl command and grep the http response for certain strings, regular expressions, or http status codes.  
 
 #### Github Analyzer
-The github security task leverages the Github API to allow you to search for specific strings in files or paths.  This can be useful for monitoring for secrets, aws keys, rds instances, etc.  
+The github security task leverages the Github API to allow you to search for specific strings in files or paths.  This can be useful for monitoring for secrets, aws keys, bad XML parser settings, etc.  
 
 #### Brakeman (Ruby on Rails Static Code Analyzer)
 The Brakeman security task performs static code analysis against Ruby on Rails projects.  
@@ -38,4 +38,14 @@ The Bandit security task performs static code analysis against Python projects.
 Generic tasks are used to perform non-specific tasks related to results. 
 
 #### Sketchy
-The Sketchy task is used to generate screenshots for Results.  This task calls the [Sketchy](https://github.com/netflix/sketchy) service (a separate application from Scumblr) and Sketchy asycronously calls back with a screenshot, text scrape, and dom capture of the Result.  A status code is also captured which can be useful for Result Filters.  
+The Sketchy task is used to generate screenshots for Results.  This task calls the [Sketchy](https://github.com/netflix/sketchy) service (a separate application from Scumblr) and Sketchy asynchronously calls back with a screenshot, text scrape, and dom capture of the Result.  A status code is also captured which can be useful for Result Filters or event filters where you'd like to monitor when Results status code changes.  
+
+### Maintenance Tasks
+Maintenance Tasks are used to perform maintenance operations against Results, Events, or other models within Scumblr as needed.  
+
+#### Event Cleaner
+The event cleaner will allow you to remove old events.  You can setup the number of days to keep events for.  
+
+#### Result Maintenance
+This task ensure every result as a vulnerablity object which can allow you to manually create vulnerabilities in results.  This is useful for Results which have no vulnerabilities identified by Security Tasks.  
+
