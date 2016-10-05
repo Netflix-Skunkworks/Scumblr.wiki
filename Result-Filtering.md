@@ -56,5 +56,66 @@ Multi-Select dropdown of workflow stages you can use to filter on results.  This
 Toggle to include results that have a status which includes the `closed` field.  
 
 ## Advanced Filtering with Metadata
+Scumblr tasks can store additional metadata within a Result.  The metadata object in results in a hash that is stored within a jsonb column which allows for flexible searching.  
+
+### What Metadata is Available?
+If You are unsure on how to use the metadata object for your search, it is helpful to observe the metadata for a particular result.  You can retrieve a Result's metadata by simply appending `/get_metadata.json` to the end of your Result ID (see example below):
+
+`https://www.your_scumblr.com/Result/12234/get_metadata.json`
+
+Here's a screenshot of our Result we used during the Getting Started guide:
+
+![](http://i.imgur.com/T66SY5N.png)
+
+### Metadata Quick Reference
+
+`{vulnerabilities: [{some_key: bar, ...}}`
+To search for if a metadata key is present, you can just search for the `key name`
+
+```
+vulnerabilities
+```
+
+`{some_item: {some_key: bar, ...}}`
+To search for a hash within a hash, you can use the `:` delimiter 
+
+```some_item:some_key```
+
+`vulnerability_count: {low: 1}`
+To search for a numerical value you can use the >=, >, <=, < == != booleans
+
+```
+vulnerability_count:low>=1
+```
+
+You can also search for the absence of a key such as:
+
+```
+!vulnerabilities
+```
+
+`{some_key: {nested_key: ["element1","element2","element3"]}}`
+To search for an element in an array, you can use the jsonb operator @>
+
+```
+some_key:nested_key@>["element1"]
+```
+
+
+
+
+
+Let's walk through how we may perform some searches using the data represented here.  It should be noted that to fully demonstrate the power of this search it's important to have a variety of security tasks configured and results to perform security operations against.  
+
+For each example below, you should be able to paste the code into your Metadata text field and perform the search. 
+
+
+
+### Show me results with Vulnerabilities
+
+`Vulnerabilities`
+
+
+
 
 ## 
