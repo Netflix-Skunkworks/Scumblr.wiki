@@ -1,4 +1,12 @@
+# Overview
+Results are objects used to perform operations against (which may include indexing, security tasks, enrichment of data, etc.).  A result simply needs to define the following:
 
+* URL
+* Title
+* Domain
+
+## Creating Results
+Results can be crated via sync tasks, search tasks or manually.  More details on creating results with tasks can be found in the [Tasks](https://github.com/Netflix/Scumblr2/wiki/Tasks) page.  
 
 ### Manual Results
 Manual results can be created a number of different ways:
@@ -23,4 +31,10 @@ res = Result.new(url: "https://www.netflix.com", title: "https://www.netflix.com
 res.save
 ```
 
-### Search Results
+## List Results
+
+### Customize Columns
+
+### List a Specific Result
+
+
