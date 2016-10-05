@@ -11,13 +11,13 @@ For reference, navigate to your Scumblr's Results page.  Let's walk through what
 ### URL
 Will match for a Result's URL.  
 
-### URL Does Not Containt
+### URL Does Not Contain
 Will remove any results that match this URL. 
 
 ### Title
 Will match for a Result's Title.  
 
-### Title Does Not Containt
+### Title Does Not Contain
 Will remove any results that match this Title. 
 
 ### Tags
