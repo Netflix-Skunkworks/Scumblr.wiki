@@ -69,20 +69,19 @@ Here's a screenshot of our Result we used during the Getting Started guide:
 
 ### Metadata Quick Reference
 
-`{vulnerabilities: [{some_key: bar, ...}}`
-To search for if a metadata key is present, you can just search for the `key name`
+`{vulnerabilities: [{some_key: bar, ...}}` - To search for if a metadata key is present, you can just search for the `key name`
 
 ```
 vulnerabilities
 ```
 
-`{some_item: {some_key: bar, ...}}`
-To search for a hash within a hash, you can use the `:` delimiter 
+`{some_item: {some_key: bar, ...}}` -  To search for a hash within a hash, you can use the `:` delimiter 
 
-```some_item:some_key```
+```
+some_item:some_key
+```
 
-`vulnerability_count: {low: 1}`
-To search for a numerical value you can use the >=, >, <=, < == != booleans
+`vulnerability_count: {low: 1}` - To search for a numerical value you can use the >=, >, <=, < == != booleans
 
 ```
 vulnerability_count:low>=1
