@@ -16,7 +16,7 @@ Sync tasks are used to create results via a variety of sources. Scumblr includes
 #### Github Sync
 The Github sync task allows you to specify a Github organization (as well as its members) or a specific user and sync all of their repositories in to Scumblr.  If you have supplied an API key you can also use this to load private repositories as well.  
 
-### Open Grok
+#### Open Grok
 The Open Grok sync task allows you to sync repositories indexed in your [Open Grok](https://opengrok.github.io/OpenGrok/) application.  
 
 ### Security Tasks
@@ -38,4 +38,4 @@ The Bandit security task performs static code analysis against Python projects.
 Generic tasks are used to perform non-specific tasks related to results. 
 
 #### Sketchy
-The Sketchy task is used to generate screenshots for Results.  This task calls the [Sketchy](https://github.com/netflix/sketchy) service (a separate application from Scumblr) and Sketchy asycronously calls back with a screenshot, text scrape, and dom capture of the Restult.  A status code is also captured which can be useful for Result Filters.  
+The Sketchy task is used to generate screenshots for Results.  This task calls the [Sketchy](https://github.com/netflix/sketchy) service (a separate application from Scumblr) and Sketchy asycronously calls back with a screenshot, text scrape, and dom capture of the Result.  A status code is also captured which can be useful for Result Filters.  
