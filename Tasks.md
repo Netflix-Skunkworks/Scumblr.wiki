@@ -49,3 +49,38 @@ The event cleaner will allow you to remove old events.  You can setup the number
 #### Result Maintenance
 This task ensure every result as a vulnerablity object which can allow you to manually create vulnerabilities in results.  This is useful for Results which have no vulnerabilities identified by Security Tasks.  
 
+### Search (Legacy)
+Search Tasks are used to sync results from sources such as Twitter, Facebook, and Google.  
+
+The following Search tasks are provided:
+
+* Google
+* Facebook
+* Twitter
+* iTunes Store
+* Certificate Transparency
+* Ebay
+* Google Play
+* Reddit
+* RSS Feeds (useful for full disclosure searches)
+* YouTube
+
+## List Tasks
+You can list tasks by navigating to the /tasks route of your Scumblr instance.  You can click the Arrow dropdowns to expand out more details on the Task.  
+
+![](http://i.imgur.com/t94wY2g.png)
+
+You can also click on the Task Name on this view to get more information.
+
+![](http://i.imgur.com/t8kt9gj.png)
+
+### Task Execution Summary
+This contains details on if the task had any error or warning messages when executing.  In addition, it will inform you which results it created or updated.
+
+### Task Execution Details
+This contains the last status message, how long the task took to complete, and when it last executed.
+
+### Task Configuration
+A simple overview on how you have configured your task.  
+
+
