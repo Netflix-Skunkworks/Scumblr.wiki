@@ -50,7 +50,6 @@ From the command line:
 	bundle install
 	rake db:create
 	rake db:schema:load
-	rake db:migrate
 
 ## Create an Admin User
 
