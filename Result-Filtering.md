@@ -102,7 +102,7 @@ top_key:nested_key@>["element1"]
 More examples coming soon.
 
 
-### Real World Examples
+### Real World Metadata Examples
 
 #### Show Me Results With Vulnerabilities
 
@@ -119,5 +119,3 @@ More examples coming soon.
 #### Show Me Results That Do Not Contain Vulnerabilities
 
 `!vulnerabilities`
-
-## 
