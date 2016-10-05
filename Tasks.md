@@ -71,7 +71,7 @@ You can navigate to /tasks view and click the "New Task" button.
 Tasks have a number of required and optional fields.  The most important ones being the Task `Name` and Task `Group`. 
 
 ### Task Groups
-Task Groups provide a way to run asynchronous batches of Tasks.  Tasks in Group 1 must completed before tasks in Group 2 will execute. This can be useful if you have tasks that are dependent on each other.  As an example you could iamgine the following:
+Task Groups provide a way to run asynchronous batches of Tasks.  Tasks in Group 1 must completed before tasks in Group 2 will execute. This can be useful if you have tasks that are dependent on each other.  As an example you could imagine the following:
 
 **Group 1**
 
@@ -79,10 +79,10 @@ Github - Find Rails Projects
 
 **Group 2**
 
-Brakeman - Rails Static Code Ananlyzer
+Brakeman - Rails Static Code Analyzer
 
-
-
+### Using Filters for Tasks
+When creating tasks, you may have results you don't want to run Security tasks against.  You can use Result Filters to seed your Task which will speed up Task execution time and ensure only results you care about are being checked.  Similarly event filters can be used to also 
 
 ## List Tasks
 You can list tasks by navigating to the /tasks route of your Scumblr instance.  You can click the Arrow dropdowns to expand out more details on the Task.  
@@ -105,4 +105,5 @@ A simple overview on how you have configured your task.
 ### Events
 Events will show you associated Events with the task.
 
-
+## Execute Tasks
+You can execute tasks by navigating to the /tasks route of your Scumblr instance.  You can select the checkboxes on tasks you want to select and click the Run action or if you'd like to execute all tasks you can click Run All Enabled Tasks.  
