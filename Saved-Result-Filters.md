@@ -33,7 +33,6 @@ A number of fields are provided which can help you easily customize your view.
 ### Metadata 
 As described in the Metadata portion of the wiki, you can further customize those columns by searching metadata fields.  
 
-![](http://i.imgur.com/1A8lJni.png)
-
+![](http://i.imgur.com/iNpCv5m.png)
 
 
