@@ -1,28 +1,7 @@
 Table of Contents
 =================
     * [Overview](Result-Filtering.md#overview)
-    * [Basic Filtering](Result-Filtering.md#basic-filtering)
-      * [URL](Result-Filtering.md#url)
-      * [URL Does Not Contain](Result-Filtering.md#url-does-not-contain)
-      * [Title](Result-Filtering.md#title)
-      * [Title Does Not Contain](Result-Filtering.md#title-does-not-contain)
-      * [Tags](Result-Filtering.md#tags)
-      * [Assignee](Result-Filtering.md#assignee)
-      * [Status](Result-Filtering.md#status)
-      * [Task (Search)](Result-Filtering.md#task-search)
-      * [Event Filter](Result-Filtering.md#event-filter)
-      * [Metadata](Result-Filtering.md#metadata)
-      * [Workflow Flag](Result-Filtering.md#workflow-flag)
-      * [Workflow Stage](Result-Filtering.md#workflow-stage)
-      * [Include closed?](Result-Filtering.md#include-closed)
-    * [Advanced Filtering with Metadata](Result-Filtering.md#advanced-filtering-with-metadata)
-      * [What Metadata is Available?](Result-Filtering.md#what-metadata-is-available)
-      * [Metadata Quick Reference](Result-Filtering.md#metadata-quick-reference)
-      * [Real World Metadata Examples](Result-Filtering.md#real-world-metadata-examples)
-        * [Show Me Results With Vulnerabilities](Result-Filtering.md#show-me-results-with-vulnerabilities)
-        * [Show Me Results With High Risk Vulnerabilities](Result-Filtering.md#show-me-results-with-high-risk-vulnerabilities)
-        * [Show Me Results That Were Created Or Updated By Task 3](Result-Filtering.md#show-me-results-that-were-created-or-updated-by-task-3)
-        * [Show Me Results That Do Not Contain Vulnerabilities](Result-Filtering.md#show-me-results-that-do-not-contain-vulnerabilities)
+    
 
 ##Overview
 Result filtering allows you to narrow down and focus your efforts on the results you care about.  
