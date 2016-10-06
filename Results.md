@@ -47,8 +47,15 @@ If you select the "Update" button you can force generation of screenshots, so if
 
 You can also delete results using the Actions page.  
 
-### Tile View
-
 ### Customize Columns
+
+### Tile View
+Clicking the Tile button will render the view such that you can see the screenshots captured for results.  
+
+![](http://i.imgur.com/C1WH6vP.png?1)
+
+![](http://i.imgur.com/mZ9eXif.png)
+
+
 
 ### List a Specific Result
