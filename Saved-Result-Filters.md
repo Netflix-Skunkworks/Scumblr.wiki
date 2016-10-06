@@ -1,3 +1,13 @@
+Table of Contents
+=================
+* [Overview](Saved-Result-Filters.md#overview)
+* [Manage Filters](Saved-Result-Filters.md#manage-filters)
+  * [Setup Email Subscriptions](Saved-Result-Filters.md#setup-email-subscriptions)
+  * [Customizing Columns](Saved-Result-Filters.md#customizing-columns)
+    * [Save columns?](Saved-Result-Filters.md#save-columns)
+    * [Built In Fields](Saved-Result-Filters.md#built-in-fields)
+  * [Metadata](Saved-Result-Filters.md#metadata)
+
 ## Overview
 This describes how you can work with Saved Result Filters and use them to customize your views, send email notifications, and share your favorite filters with other engineers who are using Scumblr.  
 
