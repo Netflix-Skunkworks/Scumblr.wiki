@@ -59,6 +59,12 @@ Clicking the Tile button will render the view such that you can see the screensh
 
 ![](http://i.imgur.com/mZ9eXif.png)
 
+To go back to List view, click the list button:
 
+![](http://i.imgur.com/PbyL50H.png)
 
 ### List a Specific Result
+
+You can list a specific result by clicking the Show button:
+
+![](http://i.imgur.com/m8ObaKt.png)
