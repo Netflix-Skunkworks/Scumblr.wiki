@@ -19,6 +19,18 @@ Scumblr ships with a number of tasks to help you streamline security automation 
 * **Bandit** - Perform static code analysis against Python projects
 * **Brakeman** - Perform static code analysis against Ruby on Rails projects.   
 
+### Search Tasks (legacy)
+* **Google**
+* **Facebook**
+* **Twitter**
+* **iTunes Store**
+* **Certificate Transparency**
+* **Ebay**
+* **Google Play**
+* **Reddit**
+* **RSS Feeds (useful for full disclosure searches)**
+* **YouTube**
+
 Scumblr also provides a number of novel features that streamline security automation including: 
 
 * Tracking, ticketing, regression monitoring, and auto-remediation of vulnerabilities
