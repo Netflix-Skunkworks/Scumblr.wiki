@@ -48,6 +48,9 @@ If you select the "Update" button you can force generation of screenshots, so if
 You can also delete results using the Actions page.  
 
 ### Customize Columns
+Columns are customizable.  If you select the gear widget in the top of the Results page you can customize the list view.  Built-in Fields are auto-filled while Metadata is a free form text field where you can customize which metadata attributes you'd like to list in this view.
+
+![](http://i.imgur.com/Teof0D7.png)
 
 ### Tile View
 Clicking the Tile button will render the view such that you can see the screenshots captured for results.  
