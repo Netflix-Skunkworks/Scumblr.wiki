@@ -1,3 +1,12 @@
+Table of Contents
+=================  
+* [Overview](Admin.md#overview)
+    * [How To Make a User Admin](Admin.md#how-to-make-a-user-admin)
+    * [Statuses](Admin.md#statuses)
+    * [Flags](Admin.md#flags)
+    * [Workflows](Admin.md#workflows)
+    * [Users](Admin.md#users)
+
 # Overview
 The Admin page has four sections: Statuses, Flags, Workflows, Users.  
 
