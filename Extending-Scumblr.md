@@ -172,39 +172,39 @@ This example includes 1 result identified in Github. These results would be impo
 Below is a simple sample of a search provider class. This class will not perform a search, but should provide guidance on what a Search Provider class should look like:
 
 ```ruby
-	class SearchProvider::FakeSearch < SearchProvider::Provider
-    	def self.provider_name
-	      "Fake Search"
-    	end
+class ScumblrTask::FakeSync < ScumblrTask::Base
+  def self.provider_name
+    "Fake Sync"
+  end
 
-	    def self.options
-    	  	{
-        		:max_result=>{name: "Max Results", description: "The maximum number of results to retrieve", required: false}
-       		}
-    	end
+  def self.options
+    {
+      :max_result=>{name: "Max Results", description: "The maximum number of results to retrieve", required: false}
+    }
+  end
 
-    	def initialize(query, options={})
-        	super
-        	@access_token = Rails.configuration.try(:simple_search_token)
-    	end
+  def initialize(query, options={})
+    super
+    @access_token = Rails.configuration.try(:simple_search_token)
+  end
 
-    	def run
-        	if(@access_token.blank?)
-            	Rails.logger.error "Unable to run Simple Search. Please define an access key as simple_search_token in the Scumblr initializer."
-            	return             
-        	end
-        
-        	# RUN SEARCH HERE
+  def run
+    if(@access_token.blank?)
+        create_error("Unable to run Fake Sync. please add access token"
+        return             
+    end
+  
+    # RUN SEARCH HERE
 
-			# Fake results
-			result = [ 
-				{title: "Netflix", url: "http://www.netlfix.com", domain: "www.netflix.com", metadata: {priority: 1}
-				{title: "Netflix Blog", url: "http://blog.netlfix.com/page1", domain: "blog.netflix.com", metadata: {priority: 2}
-			]
-		
-    	    return results
-    	end
-	end
+  # Fake results
+  @results = [ 
+    {title: "Netflix", url: "http://www.netlfix.com", domain: "www.netflix.com", metadata: {priority: 1}
+    {title: "Netflix Blog", url: "http://blog.netlfix.com/page1", domain: "blog.netflix.com", metadata: {priority: 2}
+    ]
+
+      return @results
+  end
+end
 ```
 
 ## Creating Events
