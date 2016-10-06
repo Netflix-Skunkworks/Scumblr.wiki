@@ -1,3 +1,16 @@
+Table of Contents
+=================
+* [Overview](Setup-Your-First-Security-Task.md#overview)
+  * [Create A Result](Setup-Your-First-Security-Task.md#create-a-result)
+  * [Registering A Task](Setup-Your-First-Security-Task.md#registering-a-task)
+    * [Name](Setup-Your-First-Security-Task.md#name)
+    * [Group](Setup-Your-First-Security-Task.md#group)
+    * [Finding Severity](Setup-Your-First-Security-Task.md#finding-severity)
+    * [Curl Command](Setup-Your-First-Security-Task.md#curl-command)
+    * [Response String](Setup-Your-First-Security-Task.md#response-string)
+  * [Run the Task](Setup-Your-First-Security-Task.md#run-the-task)
+  * [What's Next?](Setup-Your-First-Security-Task.md#whats-next)
+
 # Overview
 After you have setup and configured Scumblr, let's walk through how you can setup your first task.  We use tasks in Scumblr to perform searches and syncs of data sources such as dns entries in Route53 or Github repositories, analysis of result data (static, dynamic, etc.) using security tasks, and other administrative functions (removing old events/logs from Scumblr, etc.) using maintenance tasks.  More information on tasks can be found on the [Tasks wikipage](http://github.com/Netflix/Scumblr2/wiki/tasks).  
 
