@@ -167,9 +167,9 @@ github_analyzer: {owner: "Netflix",private: false,account_type: "Organization"}}
 
 This example includes 1 result identified in Github. These results would be imported into Scumblr, if not previously identified.
 
-### Sample Sync Provider
+### Sample Sync Task
 
-Below is a simple sample of a search provider class. This class will not perform a search, but should provide guidance on what a Search Provider class should look like:
+Below is a simple sample of a search provider class. This class will not perform a sync, but should provide guidance on what a Sync Task class should look like:
 
 ```ruby
 class ScumblrTask::FakeSync < ScumblrTask::Base
@@ -196,16 +196,21 @@ class ScumblrTask::FakeSync < ScumblrTask::Base
   
     # RUN SEARCH HERE
 
-  # Fake results
-  @results = [ 
-    {title: "Netflix", url: "http://www.netlfix.com", domain: "www.netflix.com", metadata: {priority: 1}
-    {title: "Netflix Blog", url: "http://blog.netlfix.com/page1", domain: "blog.netflix.com", metadata: {priority: 2}
+    # Fake results
+    @results = 
+    [ 
+      {title: "Netflix", url: "http://www.netlfix.com", domain: "www.netflix.com", metadata: {priority: 1},
+      {title: "Netflix Blog", url: "http://blog.netlfix.com/page1", domain: "blog.netflix.com", metadata: {priority: 2}
     ]
 
-      return @results
+    return @results
   end
 end
 ```
+
+## Sample Security Task Documentation Coming Soon
+
+## Sample Maintenance Task Documentation Coming Soon
 
 ## Creating Events
 You can create an event in any task type by calling `create_event(event, level)`.  By default create_event set's the event level to "Error".
@@ -225,5 +230,3 @@ ScumblrTask::Async
 Specifically for the Async task you must  define a "perform_work" function that accepts one argument (the object to operate on) and define @results which is a list of objects to perform_work on.  Optionally you can define @workers to be the number of worker threads.  
 
 ## Async Documentation Coming Soon!
- 
- 
