@@ -1,5 +1,5 @@
 # Overview
-This section of the GEtting Started guide will get you comfortable working with Vulnerabilities.  This portion assumes you have already gone through the rest of the Getting Started tasks including setting up a security task.  
+This section of the Getting Started guide will get you comfortable working with Vulnerabilities.  This portion assumes you have already gone through the rest of the Getting Started tasks including setting up a security task.  
 
 ## What are Vulnerabilities?
 In the context of Scumblr, a vulnerablity is a finding associated with a result that can be flagged either `Observational` (meaning it may not be a vulnerablity in itself) or `Critical`, `High`, `Medium`, `Low`, `Informational`.  
@@ -37,3 +37,37 @@ To simulate a regression, let's go ahead and re-run our Curl task.  Navigate to 
 Navigate back to your Result and you should see the vulnerability is now `reopened`.  
 
 ![](http://i.imgur.com/WFyQpui.png)
+
+
+## Vulnerability Deep Dive
+This section contains a little more context on how to work with vulnerabilities.  
+
+### Vulnerability Statuses
+Vulnerabilities have 5 Status types enumerated below.
+
+#### Remediated
+You can mark a vulnerability `Remediated` once it has been resolved.  If it is identified again it will be changaed to `Reopened` type. 
+
+#### False Positive
+You can mark a vulnerability `False Positive` and it will be moved into a closed state.  If it is identified again after 30 days, it will be changed to `Reopened` type. 
+
+#### Ignored
+You can mark a vulnerability `Ignored` if you don't care about the issue or it's truly a false positive.  Ignored vulnerabilities will never reopen.  
+
+#### Auto-Remediated
+Certain security tasks can auto-remediate vulnerabilities (such as the Curl security task) if the issue is no longer present.  Auto-Remediated issues will be moved into closed status.  
+
+#### Reopened
+If an issue is found to have regressed, it will be moved into `Reopened` state.  
+
+### Add Finding
+You can manually add a finding by clicking the `Add Finding` button on a result.  This can be useful for issue identified manually via code review, penetration tests, etc.  
+
+![](http://i.imgur.com/sA2ijMK.png)
+
+### Associating Vulnerabilities with Jira Tickets
+If you use Jira and have setup your Jiralicious file, you can associate a Jira ticket with your vulnerabilities.  Simply specify a comma separated list of Jira ID's and click the Update button.  Once the page is refreshed, they will be converted into links.  
+
+![](http://i.imgur.com/D6NJguT.png)
+
+![](http://i.imgur.com/RqkHWAT.png)
