@@ -4,8 +4,7 @@
 [![Join the chat at https://gitter.im/Netflix/Scumblr](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Netflix/Scumblr?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ## What is Scumblr 2?
-
-Scumblr is a web application that allows performing periodic syncs of data sources (such as Github repositories and URLs) and performing analysis (such as static analysis, dynamic checks, metadata collection) on the identified results. 
+Scumblr is a web application that allows performing periodic syncs of data sources (such as Github repositories and URLs) and performing analysis (such as static analysis, dynamic checks, and metadata collection) on the identified results. Scumblr helps you streamline proactive security through an intelligent automation framework to help you identify, track, and resolve security issues faster.  
 
 Scumblr ships with a number of tasks to help you streamline security automation including:
 
@@ -33,12 +32,13 @@ Scumblr ships with a number of tasks to help you streamline security automation 
 
 Scumblr also provides a number of novel features that streamline security automation including: 
 
-* Tracking, ticketing, regression monitoring, and auto-remediation of vulnerabilities
+* Tracking, ticketing, regression monitoring, and auto-remediation of security vulnerabilities
 * Metadata storage in results to allow for advanced result filtering
 * Customizable views and sorting of results and tasks to get you to the important details faster
+* Saveable result filters that can be shared with collegues 
 * Event model for auditing changes to results so you can keep an eye on what is happening
 * Email subscriptions for specific results or tasks you care about (such as monitoring when a security task finds a new vulnerablity)
-* Advanced asynchronous task scheduling to allow for task chaining
+* Advanced asynchronous task scheduling to allow for task chaining and task batching
 
 Scumblr uses the [Workflowable gem](https://github.com/Netflix/Workflowable) to allow setting up flexible workflows for different types of results.
 
