@@ -1,3 +1,21 @@
+Table of Contents
+=================
+* [Overview](Work-With-Result-Vulnerabilities.md#overview)
+  * [What are Vulnerabilities?](Work-With-Result-Vulnerabilities.md#what-are-vulnerabilities)
+  * [Working with a Vulnerability](Work-With-Result-Vulnerabilities.md#working-with-a-vulnerability)
+  * [Marking a Finding as Remediated](Work-With-Result-Vulnerabilities.md#marking-a-finding-as-remediated)
+    * [Vulnerability Filters](Work-With-Result-Vulnerabilities.md#vulnerability-filters)
+    * [Dealing with Regressions](Work-With-Result-Vulnerabilities.md#dealing-with-regressions)
+  * [Vulnerability Deep Dive](Work-With-Result-Vulnerabilities.md#vulnerability-deep-dive)
+    * [Vulnerability Statuses](Work-With-Result-Vulnerabilities.md#vulnerability-statuses)
+      * [Remediated](Work-With-Result-Vulnerabilities.md#remediated)
+      * [False Positive](Work-With-Result-Vulnerabilities.md#false-positive)
+      * [Ignored](Work-With-Result-Vulnerabilities.md#ignored)
+      * [Auto-Remediated](Work-With-Result-Vulnerabilities.md#auto-remediated)
+      * [Reopened](Work-With-Result-Vulnerabilities.md#reopened)
+    * [Add Finding](Work-With-Result-Vulnerabilities.md#add-finding)
+    * [Associating Vulnerabilities with Jira Tickets](Work-With-Result-Vulnerabilities.md#associating-vulnerabilities-with-jira-tickets)
+
 # Overview
 This section of the Getting Started guide will get you comfortable working with Vulnerabilities.  This portion assumes you have already gone through the rest of the Getting Started tasks including setting up a security task.  
 
