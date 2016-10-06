@@ -1,3 +1,15 @@
+Table of Contents
+=================
+* [Setup](Setting-up-Scumblr-2.0-(New-install).md#setup)
+  * [Install Prerequisites](Setting-up-Scumblr-2.0-(New-install).md#install-prerequisites)
+  * [Setup Ruby](Setting-up-Scumblr-2.0-(New-install).md#setup-ruby)
+  * [Install Rails](Setting-up-Scumblr-2.0-(New-install).md#install-rails)
+  * [Install Postgres](Setting-up-Scumblr-2.0-(New-install).md#install-postgres)
+  * [Get scumblr](Setting-up-Scumblr-2.0-(New-install).md#get-scumblr)
+  * [Setup Database](Setting-up-Scumblr-2.0-(New-install).md#setup-database)
+  * [Initial Setup](Setting-up-Scumblr-2.0-(New-install).md#initial-setup)
+  * [Start Scumblr](Setting-up-Scumblr-2.0-(New-install).md#start-scumblr)
+
 # Setup
 
 This section will walkthrough a basic setup for Scumblr 2.0 on a base Ubuntu 14.04 system. This guide assumes you have an Ubuntu system setup and available to go. Instructions are adapted: from https://gorails.com/setup/ubuntu/14.04
