@@ -8,7 +8,7 @@ This page describes some common issues you may run into when using Scumblr.
 * Try executing the Task via the command line
 * Navigate to `/events` and look for the Run event type for your specific Task
 
-### Individual Results or Task Views seem to be missing data or partials
+### Individual Results or Task Views Seem to be Missing Data or Partials
 * Check the Result or Task event pages for errors, which may indicate a bug with a partial
 * You can load a result or task's metadata by typing either `/results/<id>/get_metadata.json` or `/tasks/<id>/get_metadata.json`
 
