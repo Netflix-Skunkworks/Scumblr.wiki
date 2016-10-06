@@ -1,3 +1,31 @@
+Table of Contents
+=================
+* [Overview](Tasks.md#overview)
+  * [Task Types](Tasks.md#task-types)
+    * [Sync Tasks](Tasks.md#sync-tasks)
+      * [Github Sync](Tasks.md#github-sync)
+      * [Open Grok](Tasks.md#open-grok)
+    * [Security Tasks](Tasks.md#security-tasks)
+      * [Curl](Tasks.md#curl)
+      * [Github Analyzer](Tasks.md#github-analyzer)
+      * [Brakeman (Ruby on Rails Static Code Analyzer)](Tasks.md#brakeman-ruby-on-rails-static-code-analyzer)
+      * [Bandit (Python Static Code Analyzer)](Tasks.md#bandit-python-static-code-analyzer)
+    * [Generic Tasks](Tasks.md#generic-tasks)
+      * [Sketchy](Tasks.md#sketchy)
+    * [Maintenance Tasks](Tasks.md#maintenance-tasks)
+      * [Event Cleaner](Tasks.md#event-cleaner)
+      * [Result Maintenance](Tasks.md#result-maintenance)
+    * [Search (Legacy)](Tasks.md#search-legacy)
+  * [Create a Task](Tasks.md#create-a-task)
+    * [Task Groups](Tasks.md#task-groups)
+    * [Using Filters for Tasks](Tasks.md#using-filters-for-tasks)
+  * [List Tasks](Tasks.md#list-tasks)
+    * [Task Execution Summary](Tasks.md#task-execution-summary)
+    * [Task Execution Details](Tasks.md#task-execution-details)
+    * [Task Configuration](Tasks.md#task-configuration)
+    * [Events](Tasks.md#events)
+  * [Execute Tasks](Tasks.md#execute-tasks)
+
 # Overview
 Tasks allow you to perform CRUD operations against results.  This section will describe the different types of tasks provided, task views, task execution and grouping, as well as how to use saved restul filters and saved event filters to provide a more limited scope of results for your tasks. 
 
