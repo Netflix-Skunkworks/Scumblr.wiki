@@ -1,3 +1,21 @@
+Table of Contents
+=================
+* [Overview](Results.md#overview)
+  * [Result Details](Results.md#result-details)
+    * [Attachments](Results.md#attachments)
+    * [Comments](Results.md#comments)
+    * [Assignee](Results.md#assignee)
+    * [Subscriptions](Results.md#subscriptions)
+    * [Tags](Results.md#tags)
+    * [Workflow Flags](Results.md#workflow-flags)
+  * [Creating Results](Results.md#creating-results)
+    * [Manual Results](Results.md#manual-results)
+  * [List Results](Results.md#list-results)
+  * [Actions on Listed Results](Results.md#actions-on-listed-results)
+    * [Customize Columns](Results.md#customize-columns)
+    * [Tile View](Results.md#tile-view)
+    * [List a Specific Result](Results.md#list-a-specific-result)
+
 # Overview
 Results are objects used to perform operations against (which may include indexing, security tasks, enrichment of data, etc.).  A result simply needs to define the following:
 
