@@ -1,3 +1,9 @@
+Table of Contents
+=================  
+* [Configuration](Configuration.md#configuration)
+    * [Search Provider Configuration](Configuration.md#search-provider-configuration)
+    * [Sketchy](Configuration.md#sketchy)
+
 # Configuration
 
 Several components of Scumblr require configuration, which can be done using an initializer file. A sample is included in the repo under config/scumblr.rb.sample. This page will discuss the settings that can be configured using this file. 
