@@ -1,6 +1,6 @@
 Table of Contents
 =================
-    * [Overview](Result-Filtering.md#overview)
+* [Overview](Result-Filtering.md#overview)
     
 
 ##Overview
