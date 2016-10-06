@@ -32,9 +32,23 @@ res.save
 ```
 
 ## List Results
+You can navigate to `/results` to get a list of Results.  
+
+![](http://i.imgur.com/A405i52.png)
+
+You can click the drop down arrow on the left of the Result list to expand all Result details or click individual arrows to expand result details on a single result.  You can also click the Show button to navigate to the individual result and view additional details including result events.  
+
+## Actions on Listed Results
+You can select a checkbox on any result and the Actions associated with that result will load.  This includes the ability to assign a status to a result, add or remove result Tags (which you can use for easier searching) or assigning a particular Scumblr user to the restul.  
+
+If you select the "Update" button you can force generation of screenshots, so if you have setup integration into Sketchy, all results selected will be updated with new screenshots.  
+
+![](http://i.imgur.com/8EjYzG4.png)
+
+You can also delete results using the Actions page.  
+
+### Tile View
 
 ### Customize Columns
 
 ### List a Specific Result
-
-
