@@ -1,3 +1,15 @@
+Table of Contents
+=================
+  * [Upgrade to Scumblr 1.1](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#upgrade-to-scumblr-11)
+  * [Install Postgres and move data](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#install-postgres-and-move-data)
+    * [Create a dump of current data](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#create-a-dump-of-current-data)
+    * [Install Postgres Locally (Optional)](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#install-postgres-locally-optional)
+    * [Update configuration](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#update-configuration)
+    * [Load data into new database](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#load-data-into-new-database)
+  * [Update system](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#update-system)
+  * [Restart Scumblr](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#restart-scumblr)
+
+
 Scumblr 2.0 introduces many new features but also has slightly different requirements than the original version of Scumblr. This includes a requirement to use Postgres 9.4+ as a database. If you previously installed Scumblr 1.x and want to upgrade to the new version. Please follow the instructions listed here. All instructions assume you are working on Ubuntu 14.04 and have setup Scumblr as specified in the original documentation.
 
 **Note:** You should backup your system and database before proceeding
