@@ -69,7 +69,7 @@ You can create simple or complex workflows to be used along with your results. T
 
 # Sounds great! How do I get started?
 
-Take a look at the [wiki](https://github.com/Netflix/Scumblr/wiki) for detailed instructions on setup, configuration, and use!
+Take a look at the [wiki](https://github.com/Netflix/Scumblr2/wiki/Setting-up-Scumblr-2.0-%28New-install%29) for detailed instructions on setup, configuration, and use!
 
 ## Release History ##
 
