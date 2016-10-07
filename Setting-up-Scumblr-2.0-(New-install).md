@@ -30,7 +30,11 @@ export RAILS_ENV=development
 sudo apt-get update
 sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev libmagickcore-dev libmagickwand-dev imagemagick redis-server
     ```
-
+2. Install Bandit for python static code analysis (optional)
+    ```
+sudo apt-get install python-dev python-pip
+sudo pip install bandit
+    ```
 ## Setup Ruby
 
 1. Install rbenv:
