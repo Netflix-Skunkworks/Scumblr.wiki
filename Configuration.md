@@ -25,10 +25,16 @@ This will use the "SKETCHY_VERIFY_SSL" environment variable for this configurati
 Many search providers will need to be configured (i.e. providing access tokens, API keys, etc.) in order to work properly. For the built-in providers please see the pages below for details on their settings/configuration:
 
 * [[eBay|eBay-Search-Provider-Configuration]]
-* Facebook (Coming soon)
+* [[Facebook|Facebook-Search-Provider-Configuration]]
 * [[Google|Google Search Provider Configuration]]
 * [[Twitter|Twitter-Search-Provider-Configuration]]
-* Youtube (Coming soon)
+* [[Youtube|Youtube-Search-Provider-Configuration]]
 
+## Security Task Configuration
+
+* [[Github|Github-Sync-and-Analyzer]]
+* [[Brakeman|Brakeman-Analyzer]]
+* [[Bandit|Bandit-Analyzer]]
+* [[OpenGrok|OpenGrok-Analyzer]]
 
 ## Sketchy
