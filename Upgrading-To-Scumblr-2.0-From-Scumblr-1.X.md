@@ -167,10 +167,10 @@ rake db:migrate
 ## Install Bandit for python static code analysis (optional).  
 Run the following from the command line:
 
-    ```
+```
 sudo apt-get install python-dev python-pip
 sudo pip install bandit
-    ```
+```
 
 # Restart Scumblr
 
