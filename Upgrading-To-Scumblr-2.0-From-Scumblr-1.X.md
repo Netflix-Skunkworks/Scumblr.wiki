@@ -92,7 +92,7 @@ sudo -u postgres psql
 4. Provide a password at the prompts
 5.  Type: "\q" to exit
 
-# Install Bandit for python static code analysis (optional).  
+## Install Bandit for python static code analysis (optional).  
 Run the following from the command line
     ```
 sudo apt-get install python-dev python-pip
