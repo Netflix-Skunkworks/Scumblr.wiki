@@ -32,9 +32,13 @@ Many search providers will need to be configured (i.e. providing access tokens, 
 
 ## Security Task Configuration
 
-* [[Github|Github-Sync-and-Analyzer]]
+* [[Github Analyzer|Github-Sync-and-Analyzer]]
 * [[Brakeman|Brakeman-Analyzer]]
 * [[Bandit|Bandit-Analyzer]]
 * [[OpenGrok|OpenGrok-Analyzer]]
+
+## Sync Task Configuration
+
+* [[Github Sync|Github-Sync-and-Analyzer]]
 
 ## Sketchy
