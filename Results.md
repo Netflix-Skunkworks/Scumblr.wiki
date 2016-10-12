@@ -1,7 +1,7 @@
 Table of Contents
 =================
 * [Overview](Results.md#overview)
-  * [Result Details](Results.md#result-details)
+  * [Result Details](Results#result-details)
     * [Attachments](Results.md#attachments)
     * [Comments](Results.md#comments)
     * [Assignee](Results.md#assignee)
