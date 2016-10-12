@@ -131,7 +131,7 @@ More examples coming soon.
 
 ### Real World Metadata Examples
 
-#### Show Me Results With Vulnerabilities
+#### Show Me Results With A "vulnerabilities" key
 
 `vulnerabilities`
 
@@ -139,10 +139,10 @@ More examples coming soon.
 
 `vulnerability_count:high>0`
 
-#### Show Me Results That Were Created Or Updated By Task 3
+#### Show Me Results With Vulnerabilities Created Or Updated By Task 3 
 
 `vulnerability_count:task_id:3`
 
-#### Show Me Results That Do Not Contain Vulnerabilities
+#### Show Me Results That Do Not Contain Vulnerabilities (No "vulnerabilities" key)
 
 `!vulnerabilities`
