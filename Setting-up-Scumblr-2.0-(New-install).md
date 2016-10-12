@@ -1,14 +1,14 @@
 Table of Contents
 =================
-* [Setup](Setting-up-Scumblr-2.0-(New-install).md#setup)
-  * [Install Prerequisites](Setting-up-Scumblr-2.0-(New-install).md#install-prerequisites)
-  * [Setup Ruby](Setting-up-Scumblr-2.0-(New-install).md#setup-ruby)
-  * [Install Rails](Setting-up-Scumblr-2.0-(New-install).md#install-rails)
-  * [Install Postgres](Setting-up-Scumblr-2.0-(New-install).md#install-postgres)
-  * [Get scumblr](Setting-up-Scumblr-2.0-(New-install).md#get-scumblr)
-  * [Setup Database](Setting-up-Scumblr-2.0-(New-install).md#setup-database)
-  * [Initial Setup](Setting-up-Scumblr-2.0-(New-install).md#initial-setup)
-  * [Start Scumblr](Setting-up-Scumblr-2.0-(New-install).md#start-scumblr)
+* [Setup](Setting-up-Scumblr-2.0-(New-install)#setup)
+  * [Install Prerequisites](Setting-up-Scumblr-2.0-(New-install)#install-prerequisites)
+  * [Setup Ruby](Setting-up-Scumblr-2.0-(New-install)#setup-ruby)
+  * [Install Rails](Setting-up-Scumblr-2.0-(New-install)#install-rails)
+  * [Install Postgres](Setting-up-Scumblr-2.0-(New-install)#install-postgres)
+  * [Get scumblr](Setting-up-Scumblr-2.0-(New-install)#get-scumblr)
+  * [Setup Database](Setting-up-Scumblr-2.0-(New-install)#setup-database)
+  * [Initial Setup](Setting-up-Scumblr-2.0-(New-install)#initial-setup)
+  * [Start Scumblr](Setting-up-Scumblr-2.0-(New-install)#start-scumblr)
 
 # Setup
 

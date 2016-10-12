@@ -1,14 +1,14 @@
 Table of Contents
-=================  
-* [Overview](Admin.md#overview)
-    * [How To Make a User Admin](Admin.md#how-to-make-a-user-admin)
-    * [Statuses](Admin.md#statuses)
-    * [Flags](Admin.md#flags)
-    * [Workflows](Admin.md#workflows)
-    * [Users](Admin.md#users)
+=================
+* [Overview](Admin#overview)
+    * [How To Make a User Admin](Admin#how-to-make-a-user-admin)
+    * [Statuses](Admin#statuses)
+    * [Flags](Admin#flags)
+    * [Workflows](Admin#workflows)
+    * [Users](Admin#users)
 
 # Overview
-The Admin page has four sections: Statuses, Flags, Workflows, Users.  
+The Admin page has four sections: Statuses, Flags, Workflows, Users.
 
 ## How To Make a User Admin
 You can specify a user is admin by using the Rails console
@@ -35,4 +35,4 @@ Scumblr uses the Workflowable gem (www.github.com/netflix/workflowable) to allow
 More information on Workflows for Scumblr specifically can be found in the [Extending Scumblr](https://github.com/Netflix/Scumblr/wiki/Extending-Scumblr#workflow) section of the wiki.
 
 ## Users
-You can create new users, by clicking the `Admin` dropdown and selecting Users. There are two types of user roles: regular and admin.  Admin users have the ability to create Flags, Statuses, Workflows, and Other Users.  
+You can create new users, by clicking the `Admin` dropdown and selecting Users. There are two types of user roles: regular and admin.  Admin users have the ability to create Flags, Statuses, Workflows, and Other Users.

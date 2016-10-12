@@ -1,20 +1,20 @@
 Table of Contents
 =================
-  * [Upgrade to Scumblr 1.1](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#upgrade-to-scumblr-11)
-  * [Install Postgres and move data](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#install-postgres-and-move-data)
-    * [Create a dump of current data](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#create-a-dump-of-current-data)
-    * [Install Postgres Locally (Optional)](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#install-postgres-locally-optional)
-    * [Update configuration](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#update-configuration)
-    * [Load data into new database](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#load-data-into-new-database)
-  * [Update system](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#update-system)
-  * [Restart Scumblr](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X.md#restart-scumblr)
+  * [Upgrade to Scumblr 1.1](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#upgrade-to-scumblr-11)
+  * [Install Postgres and move data](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#install-postgres-and-move-data)
+    * [Create a dump of current data](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#create-a-dump-of-current-data)
+    * [Install Postgres Locally (Optional)](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#install-postgres-locally-optional)
+    * [Update configuration](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#update-configuration)
+    * [Load data into new database](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#load-data-into-new-database)
+  * [Update system](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#update-system)
+  * [Restart Scumblr](Upgrading-To-Scumblr-2.0-From-Scumblr-1.X#restart-scumblr)
 
 # Overview
 Scumblr 2.0 introduces many new features but also has slightly different requirements than the original version of Scumblr. This includes a requirement to use Postgres 9.4+ as a database. If you previously installed Scumblr 1.x and want to upgrade to the new version. Please follow the instructions listed here. All instructions assume you are working on Ubuntu 14.04 and have setup Scumblr as specified in the original documentation.
 
 **Note:** You should backup your system and database before proceeding
 
-**Note:** All commands should be run from the root Scumblr directory unless otherwise specified. 
+**Note:** All commands should be run from the root Scumblr directory unless otherwise specified.
 
 For convenience you may want to set an environment variable defining the Rails environment you're working in. For example:
 ```
@@ -40,7 +40,7 @@ bundle install
 rake db:migrate  # May need to specific the environment such as RAILS_ENV=development
     ```
 
-3. At this point you should stop/restart your server and confirm everything is still working normally. If everything looks good proceed to the next section. 
+3. At this point you should stop/restart your server and confirm everything is still working normally. If everything looks good proceed to the next section.
 
 # Install Postgres and move data
 
@@ -76,13 +76,13 @@ sudo apt-get install postgresql-common
 sudo apt-get install postgresql-9.5 libpq-dev
     ```
 
-2. Create a database user (replace "scumblr" with the username you want) 
+2. Create a database user (replace "scumblr" with the username you want)
 
     ```
 sudo -u postgres createuser scumblr -s
     ```
 
-3. Set a password for the user (replace "scumblr" with the username you used) 
+3. Set a password for the user (replace "scumblr" with the username you used)
 
     ```
 sudo -u postgres psql
@@ -164,7 +164,7 @@ bundle install
 rake db:migrate
     ```
 
-## Install Bandit for python static code analysis (optional).  
+## Install Bandit for python static code analysis (optional).
 Run the following from the command line:
 
 ```

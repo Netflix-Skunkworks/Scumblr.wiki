@@ -1,19 +1,19 @@
 Table of Contents
 =================
-* [Overview](Troubleshooting.md#overview)
-  * [Common Issues](Troubleshooting.md#common-issues)
-    * [Task Doesn't Seem To Execute](Troubleshooting.md#task-doesnt-seem-to-execute)
-    * [Individual Results or Task Views Seem to be Missing Data or Partials](Troubleshooting.md#individual-results-or-task-views-seem-to-be-missing-data-or-partials)
-    * [My Saved Result Filters Are Not Updating Columns](Troubleshooting.md#my-saved-result-filters-are-not-updating-columns)
-  * [Console Cheat Sheet](Troubleshooting.md#console-cheat-sheet)
-    * [Results](Troubleshooting.md#results)
-      * [Retrieve Result Metadata](Troubleshooting.md#retrieve-result-metadata)
-    * [Tasks](Troubleshooting.md#tasks)
-      * [Retrieve Task Events](Troubleshooting.md#retrieve-task-events)
-      * [Execute a Task](Troubleshooting.md#execute-a-task)
+* [Overview](Troubleshooting#overview)
+  * [Common Issues](Troubleshooting#common-issues)
+    * [Task Doesn't Seem To Execute](Troubleshooting#task-doesnt-seem-to-execute)
+    * [Individual Results or Task Views Seem to be Missing Data or Partials](Troubleshooting#individual-results-or-task-views-seem-to-be-missing-data-or-partials)
+    * [My Saved Result Filters Are Not Updating Columns](Troubleshooting#my-saved-result-filters-are-not-updating-columns)
+  * [Console Cheat Sheet](Troubleshooting#console-cheat-sheet)
+    * [Results](Troubleshooting#results)
+      * [Retrieve Result Metadata](Troubleshooting#retrieve-result-metadata)
+    * [Tasks](Troubleshooting#tasks)
+      * [Retrieve Task Events](Troubleshooting#retrieve-task-events)
+      * [Execute a Task](Troubleshooting#execute-a-task)
 
 # Overview
-This page describes some common issues you may run into when using Scumblr.  
+This page describes some common issues you may run into when using Scumblr.
 
 ## Common Issues
 
