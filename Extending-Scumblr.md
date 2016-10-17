@@ -43,30 +43,36 @@ You will need to have already created the workflow through the workflowable admi
 
 Once the flag has been created it is ready to be used in Scumbr. See the "Workflow Flags" section above for instructions on how to assign and use workflows from the result view page.
 
-## Search Providers
+## Tasks
  
-It is possible to define new search providers that are capable of searching for and identifying results. This is done by implemnting a class that conform to the search provider API and placing the provider file in lib/providers. All search providers should be a subclass of SearchProvider::Provider.
+It is possible to define new tasks that are capable of syncing or analyzing results.
 
-### Search Provider Methods
+### Base
+The Base task is the most common task type.  It is single threaded.  If you are using it you will need to inherit from:
+
+`ScumblrTask::Base`
+
+### Base Class Provider Methods
 
 A search provider generally needs to implement 4 functions:
 
-**self.provider_name**: This function allow Scumblr to retrieve and present a readable name for the provider
+**self.task_type_name**: This function allow Scumblr to retrieve and present a readable name for the provider
 
-**self.options**: This function allow defined what options can/should be passed into the provider. These options are defined when creating the Search
+**self.task_category**: This function allow Scumblr to determine the category (security, sync, etc.).  
 
-**initialize(query, options={})**: This function is often overridden in order to retrieve an access token from the configuration or otherwise setup the provider
+**self.options**: This function allow defined what options can/should be passed into the provider. These options are defined when creating the Task
+
+**initialize(query, options={})**: This function is often overridden in order to retrieve an access token from the configuration or otherwise setup the task
 
 **run**: This function performs the search and returns the results
 
-
-#### Provider Name Function
+#### Base Class Task Type Name Function
 
 **Parameters:** None
 
 **Return Value:** String
 
-This simple function returns the provider name when called Scumblr needs to get the human readable name for the provider. For example SeachProvider::AppStore.provider_name will return "Apple Store Search"
+This simple function returns the task type name when called Scumblr needs to get the human readable name for the provider. For example ScumblrTask::CurlAnalyzer.task_type_name will return "Curl Analyzer"
 
 #### Options Function
 
@@ -84,27 +90,47 @@ This function will return a hash that defines which options can/should be passed
 
 **value[:name]** (string) The name of the option 
 
+**value[:type]** (string) The type of UI element to render for the Task.  Examples include `:choice`, `:string`, `:text`, `:boolean`.
+
 **value[:description]** (string) A description of the option 
 
-**value[:requred]** (boolean) Is the option required
+**value[:required]** (boolean) Is the option required
 
 
 ##### Example
 
-	{
-		:results=>{name: "Max results (200)", description: "Specifiy the number of results to retrieve", required: false},
-		:require_all_terms=>{name: "Require all terms", description: "If set to \"true\" will ensure all search terms contained in result", required: false}
-	}
+```ruby
+    {
+      :sync_type => {name: "Sync Type (Organization/User)",
+                 description: "Should this task retrieve repos for an organization or for a user?",
+                 required: false,
+                 type: :choice,
+                 default: :both,
+                 choices: [:org, :user]},
+      :owner => {name: "Organization/User",
+                  description: "Specify the organization or user.",
+                  required: true,
+                  type: :string},
+      :members => {name: "Import Organization Members' Repos",
+                  description: "If syncing for an organization, should the task also import Repos owned by members of the organization.",
+                  required: false,
+                  type: :boolean},
+      :scope_visibility => {name: "Repo Visibility",
+                  description: "Should the task sync public repos, private repos, or both.",
+                  required: true,
+                  type: :choice,
+                  default: :both,
+                  choices: [:both, :public, :private]}
+    }
+```
 
-If self.options returns this hash, the provider will have two optional options that can be defined when creating a search: "Max results (200)" and "Require all terms"
-
-#### Initialize Funciton
+#### Initialize Function
 
 **Parameters:** query (string), options (hash, optional)
 
 **Return Value:** None
 
-The default initializer will set the query to @query and the options to @options. These values (@query, @options) can be accessed from the run function. If the initializer is overridden, the overriding function can call "super" to setup these values, or overriding function can setup the appropriate values for the run function itself.
+The default initializer will set the options to @options and all results to @results. These values (@options, @results) can be accessed from the run function. If the initializer is overridden, the overriding function can call "super" to setup these values, or overriding function can setup the appropriate values for the run function itself.  
 
 This function is often used to pull API keys or other credentials from the config file. If using the convention used for the out of the box search providers, this data should be put in config/initializers/scumbr.rb and would be accessed using:
 
@@ -116,7 +142,9 @@ This function is often used to pull API keys or other credentials from the confi
 
 **Return Value:** results (array of results hashes)
 
-The run function should perform the search and return any identified results. If using the default initalizer, the query to search will be stored in @query and the options in @options. Options can be accessed using the same key as that used in the options hash. So, for example, if the options hash defined an options ":results", this value would be retrieved using @options[:results]
+The run function should perform either a sync and return any identified results or provide a security check which may create or modify existing results. For security tasks you can use the @results object to work on existing results.  
+
+Options can be accessed using the same key as that used in the options hash. So, for example, if the options hash defined an options ":follow_redirects", this value would be retrieved using @options[:follow_redirects]
 
 ##### Results Hash
 
@@ -130,57 +158,75 @@ The run function should perform the search and return any identified results. If
 
 ##### Example
 
-	[ 
-		{title: "Netflix", url: "http://www.netlfix.com", domain: "www.netflix.com", metadata: {priority: 1}
-		{title: "Netflix Blog", url: "http://blog.netlfix.com/page1", domain: "blog.netflix.com", metadata: {priority: 2}		
-	]
-
-This example includes 2 results: one for the Netflix main site and one for the Netflix Blog. These results would be imported into Scumbr, if not previously identified.
-
-
-### Sample Search Provider
-
-Below is a simple sample of a search provider class. This class will not perform a search, but should provide guidence on what a Search Provider class should look like:
-
 ```ruby
-	class SearchProvider::FakeSearch < SearchProvider::Provider
-    	def self.provider_name
-	      "Fake Search"
-    	end
-
-	    def self.options
-    	  	{
-        		:max_result=>{name: "Max Results", description: "The maximum number of results to retrieve", required: false}
-       		}
-    	end
-
-    	def initialize(query, options={})
-        	super
-        	@access_token = Rails.configuration.try(:simple_search_token)
-    	end
-
-    	def run
-        	if(@access_token.blank?)
-            	Rails.logger.error "Unable to run Simple Search. Please define an access key as simple_search_token in the Scumblr initializer."
-            	return             
-        	end
-        
-        	# RUN SEARCH HERE
-
-			# Fake results
-			result = [ 
-				{title: "Netflix", url: "http://www.netlfix.com", domain: "www.netflix.com", metadata: {priority: 1}
-				{title: "Netflix Blog", url: "http://blog.netlfix.com/page1", domain: "blog.netflix.com", metadata: {priority: 2}
-			]
-		
-    	    return results
-    	end
-	end
+[ 
+    {title: "Netflix/sketchy", url: "http://www.github.com/Netflix/Sketchy", domain: "www.github.com", {
+github_analyzer: {owner: "Netflix",private: false,account_type: "Organization"}}	
+]
 ```
 
+This example includes 1 result identified in Github. These results would be imported into Scumblr, if not previously identified.
+
+### Sample Sync Task
+
+Below is a simple sample of a search provider class. This class will not perform a sync, but should provide guidance on what a Sync Task class should look like:
+
+```ruby
+class ScumblrTask::FakeSync < ScumblrTask::Base
+  def self.provider_name
+    "Fake Sync"
+  end
+
+  def self.options
+    {
+      :max_result=>{name: "Max Results", description: "The maximum number of results to retrieve", required: false}
+    }
+  end
+
+  def initialize(query, options={})
+    super
+    @access_token = Rails.configuration.try(:simple_search_token)
+  end
+
+  def run
+    if(@access_token.blank?)
+        create_error("Unable to run Fake Sync. please add access token"
+        return             
+    end
+  
+    # RUN SEARCH HERE
+
+    # Fake results
+    @results = 
+    [ 
+      {title: "Netflix", url: "http://www.netlfix.com", domain: "www.netflix.com", metadata: {priority: 1},
+      {title: "Netflix Blog", url: "http://blog.netlfix.com/page1", domain: "blog.netflix.com", metadata: {priority: 2}
+    ]
+
+    return @results
+  end
+end
+```
+
+## Sample Security Task Documentation Coming Soon
+
+## Sample Maintenance Task Documentation Coming Soon
+
+## Creating Events
+You can create an event in any task type by calling `create_event(event, level)`.  By default create_event set's the event level to "Error".
+
+## Stylizing your Data with Partials Documentation Coming Soon
 
 
+### Async
+The Async class helps with automatic multithreading.  
 
- 
- 
- 
+If you are using it you will need to inherit from:
+
+```
+ScumblrTask::Async
+```
+
+Specifically for the Async task you must  define a "perform_work" function that accepts one argument (the object to operate on) and define @results which is a list of objects to perform_work on.  Optionally you can define @workers to be the number of worker threads.  
+
+## Async Documentation Coming Soon!
