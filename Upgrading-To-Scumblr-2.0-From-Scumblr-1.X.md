@@ -100,15 +100,15 @@ sudo -u postgres psql
 
     ```
 development:
- adapter: postgresql
- host: localhost          # Update if you did not install postgres locally
- port: 5432
- username: scumblr        # Update based on the username you set
- password: scumblr        # Update based on the password you set
- database: scumblr_dev    # Update based on the database name you'd like to use
- pool: 5
- timeout: 5000
-    ```
+        adapter: postgresql
+        host: localhost          # Update if you did not install postgres locally
+        port: 5432
+        username: scumblr        # Update based on the username you set
+        password: scumblr        # Update based on the password you set
+        database: scumblr_dev    # Update based on the database name you'd like to use
+        pool: 5
+        timeout: 5000
+```
 
 ## Load data into new database
 
