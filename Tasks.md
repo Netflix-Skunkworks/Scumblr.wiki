@@ -25,6 +25,8 @@ Table of Contents
     * [Task Configuration](Tasks#task-configuration)
     * [Events](Tasks#events)
   * [Execute Tasks](Tasks#execute-tasks)
+    * [Automatic Syncing](Tasks#automatic-syncing)
+
 
 # Overview
 Tasks allow you to perform CRUD operations against results.  This section will describe the different types of tasks provided, task views, task execution and grouping, as well as how to use saved restul filters and saved event filters to provide a more limited scope of results for your tasks.
@@ -135,3 +137,18 @@ Events will show you associated Events with the task.
 
 ## Execute Tasks
 You can execute tasks by navigating to the /tasks route of your Scumblr instance.  You can select the checkboxes on tasks you want to select and click the Run action or if you'd like to execute all tasks you can click Run All Enabled Tasks.
+
+### Automatic Syncing
+
+In order to allow Scumblr to automatically run tasks and send email notifications, you may want to setup cron jobs using the appropriate rake tasks.
+
+This task will run all the enabled tasks in groups as they are configured in Scumblr and then send out email notifications:
+```
+rake run_tasks_and_email_updates
+```
+
+There are also two rake tasks available to run tasks and send notifications independently:
+```
+rake run_tasks # run all tasks
+rake send_email_updates # send notifications
+```
