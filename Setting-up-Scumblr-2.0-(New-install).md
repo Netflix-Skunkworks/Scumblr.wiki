@@ -113,7 +113,7 @@ postgres=# \password scumblr
 
     ```
 git clone https://github.com/Netflix/Scumblr.git
-cd scumblr
+cd Scumblr
 bundle install
     ```
 
