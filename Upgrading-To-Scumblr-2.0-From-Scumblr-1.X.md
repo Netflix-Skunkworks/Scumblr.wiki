@@ -187,5 +187,14 @@ http://<scumblr_host>:3000
 
 # Other Changes
 
-* If you had setup cron jobs in Scumblr 1.0 to run searches, you'll need to change the name of the rake task being run. See instructions here: https://github.com/Netflix/Scumblr/wiki/Tasks#automatic-syncing
+## Automatic Syncing
+
+If you had setup cron jobs in Scumblr 1.0 to run searches, you'll need to change the name of the rake tasks being run. The new tasks that are available are:
+```
+rake run_tasks_and_email_updates # Run all enabled tasks and then send email updates
+rake run_tasks # Run all enabled tasked only
+rake send_email_updates # Run email updates only
+``` 
+
+Further instructions here: https://github.com/Netflix/Scumblr/wiki/Tasks#automatic-syncing
 
