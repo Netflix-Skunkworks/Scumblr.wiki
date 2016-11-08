@@ -184,3 +184,8 @@ You should now be able to connect to Scumblr:
 ```
 http://<scumblr_host>:3000
 ```
+
+# Other Changes
+
+* If you had setup cron jobs in Scumblr 1.0 to run searches, you'll need to change the name of the rake task being run. See instructions here: https://github.com/Netflix/Scumblr/wiki/Tasks#automatic-syncing
+
