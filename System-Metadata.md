@@ -10,6 +10,7 @@ Table of Contents
 System Metadata allows you to store an arbitrary collection of JSON data to share between tasks.  The purpose of this is to allow you to simplify administration of your tasks.  
 
 ## System Metadata View
+![](http://i.imgur.com/g1cPtRm.png)
 
 ## Creating System Metadata
 
