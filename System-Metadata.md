@@ -13,7 +13,10 @@ System Metadata allows you to store an arbitrary collection of JSON data to shar
 ![](http://i.imgur.com/g1cPtRm.png)
 
 ## Creating System Metadata
+Click the `New System Metadata` button to create a new metadata object.  For all currrent plugins, the metadata should be in json array format only.
 
+![](http://i.imgur.com/qefoDgG.png)
+ 
 ## System Metadata For Curl
 
 ## System Metadata For Github
