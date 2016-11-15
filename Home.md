@@ -71,23 +71,5 @@ You can create simple or complex workflows to be used along with your results. T
 
 Take a look at the [[wiki|Setting-up-Scumblr-2.0-(New-install)]] for detailed instructions on setup, configuration, and use!
 
-## Release History ##
-
-**Version 2.0** - "Dirty Laundry" - *October 12th, 2016*
-
-This is a major release that addresses a number of bugs and adds many new features
-
-* Refactored to be a more generic system for tracking assets and running security checks
-* New task types have been created: Security Tasks, Sync Tasks, Maintenance Tasks
-* New integrations for a better understanding of your environment including Github code searching, static analyzers, and dynamic checks
-* New features for tracking results, searching and sorting
-* New Event model for security relevant changes, error tracking, and audit purposes
-* Metadata storage in results to allow for advanced result filtering
-* Customizable views
-* Tracking, ticketing, regression monitoring, and auto-remediation of security vulnerabilities
-* Numerous bug fixes
-
-**Version 1.0** - "Initial Release" - *August 21st, 2014*
-
 ## Contributing ##
 Pull requests welcome!  See the [Contributing](https://github.com/Netflix/Scumblr2/CONTRIBUTING.md) doc for details.
