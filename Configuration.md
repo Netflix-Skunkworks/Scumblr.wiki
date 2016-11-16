@@ -3,7 +3,7 @@ Table of Contents
 * [Configuration](Configuration#configuration)
     * [Search Provider Configuration](Configuration#search-provider-configuration)
     * [Sketchy](Configuration#sketchy)
-    * [Routing for Email Notifications and Sketchy](Configuration#routing-for-email-notificationssand-sketchy)
+    * [Routing for Email Notifications and Sketchy](Configuration#routing-for-email-notifications-and-sketchy)
 
 # Configuration
 
