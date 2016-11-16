@@ -3,6 +3,7 @@ Table of Contents
 * [Configuration](Configuration#configuration)
     * [Search Provider Configuration](Configuration#search-provider-configuration)
     * [Sketchy](Configuration#sketchy)
+    * [Routing for Email Notifications and Sketchy](Configuration#routing-for-dmail-notificationssand-sketchy)
 
 # Configuration
 
@@ -19,6 +20,15 @@ Several components of Scumblr require configuration, which can be done using an 
 `config.sketchy_verify_ssl = ENV["SKETCHY_VERIFY_SSL"]`
 
 This will use the "SKETCHY_VERIFY_SSL" environment variable for this configuration setting.
+
+## Routing for Email Notifications and Sketchy
+
+If you plan to use email notifications or the sketchy integration, you should ensure the default URL options are set correctly. This can be done in the config/environments/* files. Placeholders are located at the end of the production.rb and test.rb files. Example:
+
+	Rails.application.routes.default_url_options[:host] = "scumblr.com"
+	Rails.application.routes.default_url_options[:protocol] = "https"
+
+The :host option can also use an IP address and/or include the port if non-standard (i.e. "192.168.10.101:3000"). In addition, you may need to setup configure your Rails environment configuration to allow the application to send email. See instructions here: http://guides.rubyonrails.org/action_mailer_basics.html#action-mailer-configuration
 
 ## Search Provider Configuration
 
