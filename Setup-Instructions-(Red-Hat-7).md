@@ -97,16 +97,17 @@ then, after you're done with the install
 ## Setup Database
 Edit the config/database.yml to point to your database. Example (update to match your username, password, host and database name):
 
-> development:
->     adapter: postgresql
->     host: localhost
->     port: 5432
->     username: scumblr
->     password: scumblr
->     database: scumblr_dev
->     pool: 5
->     timeout: 5000
-
+```
+  development:
+      adapter: postgresql
+      host: localhost
+      port: 5432
+      username: scumblr
+      password: scumblr
+      database: scumblr_dev
+      pool: 5
+      timeout: 5000
+```
 Initialize the database
 ```
 sudo /usr/pgsql-9.5/bin/postgresql95-setup initdb
