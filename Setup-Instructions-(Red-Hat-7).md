@@ -1,4 +1,4 @@
-The instructions below were provided by a community member (@smoebot) and are not supported. YMMV. Please questions or issues can be reported here: https://github.com/Netflix/Scumblr/issues/128
+The instructions below were provided by a community member (@smoebot) and are not supported. Questions or issues can be reported here: https://github.com/Netflix/Scumblr/issues/128
 
 ## Install prerequisites
 From the command line run the following commands:
