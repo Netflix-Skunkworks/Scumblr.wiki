@@ -1,6 +1,8 @@
 * [[Home]]
-* [[Setting Up Scumblr 2.0 (New Install)]]
-* [[Upgrading To Scumblr 2.0 From Scumblr 1.X]]
+* Setup/Install:
+  * [[New Install (Ubuntu)|Setting Up Scumblr 2.0 (New Install)]]
+  * [[New Install (Red Hat 7)|Setup Instructions (Red Hat 7)]]
+  * [[Upgrade to Scumblr 2.0 From Scumblr 1.X|Upgrading To Scumblr 2.0 From Scumblr 1.X]]
 * [[Configuration]]
 * [[Getting Started]]
   * [[Setup Your First Security Task |Setup-Your-First-Security-Task]]
