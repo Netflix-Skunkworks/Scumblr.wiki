@@ -139,7 +139,7 @@ rbenv rehash
 
     ```
 git fetch --tags
-git checkout tags/v2.0
+git checkout tags/v2.0.1a
     ```
 
 3. Run the following commands to install required gems
