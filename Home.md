@@ -72,4 +72,4 @@ You can create simple or complex workflows to be used along with your results. T
 Take a look at the [[wiki|Setting-up-Scumblr-2.0-(New-install)]] for detailed instructions on setup, configuration, and use!
 
 ## Contributing ##
-Pull requests welcome!  See the [Contributing](https://github.com/Netflix/Scumblr2/CONTRIBUTING.md) doc for details.
+Pull requests welcome!  See the [Contributing](https://github.com/Netflix/Scumblr/CONTRIBUTING.md) doc for details.
