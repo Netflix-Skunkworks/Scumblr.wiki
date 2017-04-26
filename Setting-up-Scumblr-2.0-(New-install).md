@@ -59,10 +59,10 @@ rbenv global 2.3.1
 
 3. Install gems
 
-   ```
+```
 gem install bundler --no-ri --no-rdoc
 gem install sidekiq --no-ri --no-rdoc
-````
+```
 
 ## Install Rails
 
