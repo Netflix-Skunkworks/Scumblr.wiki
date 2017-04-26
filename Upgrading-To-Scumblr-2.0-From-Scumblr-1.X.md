@@ -29,7 +29,7 @@ The first step to upgrade is making sure you're on the latest pre-2.0 version, w
 
 2. From your existing Scumblr folder run the following commands:
 
-    ```
+```
 # Update the code to 1.1
 git fetch --tags
 git checkout tags/v1.1
@@ -38,7 +38,7 @@ bundle install
 
 # Migrate the database
 rake db:migrate  # May need to specific the environment such as RAILS_ENV=development
-    ```
+```
 
 3. At this point you should stop/restart your server and confirm everything is still working normally. If everything looks good proceed to the next section.
 
@@ -56,9 +56,9 @@ The new version of Scumblr requires Postgres 9.4+. Please follow the instruction
 
 1. Run the following command:
 
-    ```
+```
 rake db:data:dump
-    ```
+```
 
 2. This should create a data.yml file inside the db folder. Confirm this file has been created.
 
@@ -68,26 +68,26 @@ rake db:data:dump
 
 1. Run the following commands to install Postgres
 
-    ```
+```
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
 wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -
 sudo apt-get update
 sudo apt-get install postgresql-common
 sudo apt-get install postgresql-9.5 libpq-dev
-    ```
+```
 
 2. Create a database user (replace "scumblr" with the username you want)
 
-    ```
+```
 sudo -u postgres createuser scumblr -s
-    ```
+```
 
 3. Set a password for the user (replace "scumblr" with the username you used)
 
-    ```
+```
 sudo -u postgres psql
 \password scumblr
-    ```
+```
 
 4. Provide a password at the prompts
 5.  Type: "\q" to exit
@@ -98,7 +98,7 @@ sudo -u postgres psql
 
 1. Update your database configuration file (config/database.yml) to point to your new database. Example:
 
-    ```
+```
 development:
         adapter: postgresql
         host: localhost          # Update if you did not install postgres locally
@@ -116,53 +116,53 @@ development:
 
 1. Run the following commands:
 
-    ```
+```
 # Create the blank database specified in the database.yaml file
 rake db:create
 
 # Load saved data into database
 rake db:load
-    ```
+```
 
 # Update system
 
 1. Run the following commands to install Ruby 2.3.1 (assuming rbenv used)
 
-    ```
+```
 rbenv install 2.3.1
 rbenv global 2.3.1
 ruby -v
 rbenv rehash
-    ```
+```
 
 2. Get the 2.0 Scumblr code:
 
-    ```
+```
 git fetch --tags
 git checkout tags/v2.0.1a
-    ```
+```
 
 3. Run the following commands to install required gems
 
-    ```
+```
 gem install bundler --no-ri --no-rdoc
 gem install sidekiq --no-ri --no-rdoc
 rbenv rehash
-    ```
+```
 
 
 
 4. Update the Gem bundle
 
-    ```
+```
 bundle install
-    ```
+```
 
 5. Update the database
 
-    ```
+```
 rake db:migrate
-    ```
+```
 
 ## Install Bandit for python static code analysis (optional).
 Run the following from the command line:
@@ -197,4 +197,3 @@ rake send_email_updates # Run email updates only
 ``` 
 
 Further instructions here: https://github.com/Netflix/Scumblr/wiki/Tasks#automatic-syncing
-
