@@ -39,7 +39,7 @@ sudo pip install bandit
 
 1. Install rbenv:
 
-    ```
+```
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
@@ -48,33 +48,33 @@ exec $SHELL
 git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
 exec $SHELL
-    ```
+```
 
 2. Install ruby 2.3.1
 
-    ```
+```
 rbenv install 2.3.1
 rbenv global 2.3.1
-    ```
+```
 
 3. Install gems
 
    ```
 gem install bundler --no-ri --no-rdoc
 gem install sidekiq --no-ri --no-rdoc
-    ````
+````
 
 ## Install Rails
 
 1. From the command line run the following commands:
 
-    ```
+```
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
 gem install rails -v 4.2.6 --no-ri --no-rdoc
 rbenv rehash
-    ```
+```
 
 ## Install Postgres
 
@@ -82,26 +82,26 @@ rbenv rehash
 
 1. Run the following commands:
 
-    ```
+```
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
 wget --quiet -O - http://apt.postgresql.org/pub/repos/apt/ACCC4CF8.asc | sudo apt-key add -
 sudo apt-get update
 sudo apt-get install postgresql-common
 sudo apt-get install postgresql-9.5 libpq-dev
-    ```
+```
 
 2. Setup a database user
 
-    ```
+```
 sudo -u postgres createuser scumblr -s
-    ```
+```
 
 3. Setup a database password
 
-    ```
+```
 sudo -u postgres psql
 postgres=# \password scumblr
-    ```
+```
 
 2. At the prompts create a password
 3. Type '\q' to quit
@@ -111,18 +111,18 @@ postgres=# \password scumblr
 
 1. Run the following commands:
 
-    ```
+```
 git clone https://github.com/Netflix/Scumblr.git
 cd Scumblr
 bundle install
-    ```
+```
 
 ## Setup Database
 
 
 1. Edit the config/database.yml to point to your database. Example (update to match your username, password, host and database name):
 
-    ```
+```
 development:
         adapter: postgresql
         host: localhost
@@ -132,42 +132,42 @@ development:
         database: scumblr_dev
         pool: 5
         timeout: 5000
-    ```
+```
 
 2. Create the database
 
-    ```
+```
 rake db:create
 rake db:structure:load
-    ```
+```
 
 ## Initial Setup
 
 1. Setup an admin user
 
-    ```
+```
 rails c
-    ```
+```
 
 2. In the console:
 
-    ```
+```
 user = User.new
 user.email = "<Valid email address>"
 user.password = "<Password>"
 user.password_confirmation = "<Password>"
 user.admin = true
 user.save
-    ```
+```
 
 ## Start Scumblr
 
 1. From the command line from the Scumblr root folder:
 
-    ```
+```
 redis-server &
 bundle exec sidekiq -l log/sidekiq.log &
 bundle exec rails s -b 0.0.0.0 &
-    ```
+```
 
 2. Now connect to your server on port 3000 (http://localhost:3000 in a browser if running on your local machine).
