@@ -117,6 +117,14 @@ cd Scumblr
 bundle install
 ```
 
+### Secrets
+
+You should generate secrets for the Rails Application and Devise using:
+
+	rake secret
+	
+Run this command three times to create three new secrets. In config/initializers/secret_token.rb replace Scumblr::Application.config.secret_token and Rails.application.config.secret_key_base. In devise.rb replace config.secret_key.
+
 ## Setup Database
 
 
