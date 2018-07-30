@@ -46,7 +46,6 @@ gem install sidekiq --no-ri --no-rdoc
 
 ## Install Rails
 ```
-curl -sL https://rpm.nodesource.com/setup_6.x | sudo -E bash -
 sudo yum install nodejs
 
 gem install rails -v 4.2.6 --no-ri --no-rdoc
